@@ -1,0 +1,21 @@
+# Portofolio Laurensius Dwi Juniansyah
+
+Situs portofolio statis bergaya glassmorphism, ditulis dengan HTML, CSS, dan JavaScript biasa (tanpa framework).
+
+Lihat langsung: https://renjqwerty.github.io/
+
+## Isi
+
+- Sambutan animasi "Halo, selamat datang", lalu profil, pengalaman, penelitian, studi kasus, proyek digital, keahlian, pendidikan, dan kontak.
+- Mode gelap dan terang, serta pilihan animasi penuh atau dikurangi (mengikuti pengaturan perangkat).
+
+## Menjalankan di komputer
+
+Buka `index.html` di browser. Tidak perlu instalasi apa pun. Font dimuat dari Google Fonts; tanpa internet, font bawaan sistem dipakai.
+
+## Mengubah isi
+
+- Teks dan data: edit `index.html`.
+- Foto: ganti `assets/foto.jpg` (rasio 3:4).
+- Video proyek: ganti `assets/pengejaran-malam.mp4` dan `assets/poster-pengejaran.jpg`.
+- Gambar pratinjau tautan: `assets/og-image.png` (1200 x 630 piksel).

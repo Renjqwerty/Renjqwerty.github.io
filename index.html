@@ -1,0 +1,1458 @@
+<!doctype html>
+<html lang="id" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Laurensius Dwi Juniansyah, S.AP. | Portofolio</title>
+<meta name="description" content="Portofolio Laurensius Dwi Juniansyah, Sarjana Administrasi Publik Universitas Bengkulu. Kebijakan publik, administrasi pemerintahan, tata kelola data, dan penelitian tentang digital layering pada SIGA.">
+<meta name="author" content="Laurensius Dwi Juniansyah">
+<meta name="theme-color" content="#040916">
+<meta name="color-scheme" content="dark light">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:title" content="Laurensius Dwi Juniansyah, S.AP. | Portofolio">
+<meta property="og:description" content="Sarjana Administrasi Publik Universitas Bengkulu. Kebijakan publik, administrasi pemerintahan, dan tata kelola data.">
+<meta property="og:url" content="https://renjqwerty.github.io/">
+<meta property="og:image" content="https://renjqwerty.github.io/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://renjqwerty.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232F8BFF'/%3E%3Cstop offset='1' stop-color='%230A4FB5'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%23FFD98A' stroke-width='3' opacity='.9'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='28' fill='white'%3EL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400..500&display=swap">
+<script>
+/* Dijalankan sebelum halaman digambar: tandai JS aktif, pasang tema, dan siapkan pengaman. */
+(function () {
+  var r = document.documentElement, pref = null, os = false;
+  r.classList.add('js', 'intro-lock');
+  try {
+    r.setAttribute('data-theme', localStorage.getItem('tema') === 'light' ? 'light' : 'dark');
+    pref = localStorage.getItem('gerak');
+  } catch (e) {}
+  try { os = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+  /* Gerak dikurangi jika sistem memintanya, kecuali pengunjung memilih animasi penuh. */
+  if (pref === 'kurang' || (pref !== 'penuh' && os)) r.classList.add('reduce-motion');
+  setTimeout(function () {
+    if (!window.__ok) { r.classList.add('no-anim'); r.classList.remove('intro-lock'); }
+  }, 7000);
+})();
+</script>
+<style>
+/* ==========================================================
+   Properti untuk cincin halo yang berputar
+   ========================================================== */
+@property --a { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+
+/* ==========================================================
+   Token
+   ========================================================== */
+:root {
+  --font-ui: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-read: "Literata", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --wrap: 1160px;
+  --gutter: clamp(18px, 4.5vw, 48px);
+  --r: 28px;
+  --r-sm: 18px;
+  --ease: cubic-bezier(.2, .8, .2, 1);
+  --gold: #FFD98A;
+  --gold-2: #F4B648;
+  --cyan: #6FE3FF;
+  --coral: #FF7A6B;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #040916;
+  --text: #E6EEFF;
+  --strong: #FFFFFF;
+  --muted: #A8B8D9;
+  --accent: #7DB8FF;
+  --g1: rgba(255, 255, 255, .115);
+  --g2: rgba(255, 255, 255, .04);
+  --edge1: rgba(255, 255, 255, .55);
+  --edge2: rgba(255, 255, 255, .07);
+  --edge3: rgba(255, 255, 255, .24);
+  --chip: rgba(255, 255, 255, .075);
+  --line: rgba(255, 255, 255, .13);
+  --shadow: 0 34px 70px -30px rgba(0, 5, 25, .9), 0 2px 10px rgba(0, 0, 0, .28);
+  --b1: rgba(8, 92, 214, .62);
+  --b2: rgba(34, 184, 255, .30);
+  --b3: rgba(70, 80, 230, .40);
+  --b4: rgba(255, 200, 90, .17);
+  --b5: rgba(255, 95, 80, .14);
+  --blur: 22px;
+  --spot: rgba(255, 255, 255, .16);
+  --stamp: #FF8478;
+  --num-1: #FFFFFF;
+  --num-2: #FFD98A;
+  --intro-bg: radial-gradient(70% 60% at 50% 45%, rgba(10, 95, 208, .42), rgba(3, 8, 22, .82) 72%);
+  --halo-ink: #FFE7B0;
+  --bar-before: rgba(255, 255, 255, .38);
+  --float-bg: linear-gradient(135deg, rgba(5, 12, 34, .68), rgba(5, 12, 34, .42));
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #EAF1FF;
+  --text: #0E1C3C;
+  --strong: #04122E;
+  --muted: #3F5178;
+  --accent: #0757C9;
+  --g1: rgba(255, 255, 255, .78);
+  --g2: rgba(255, 255, 255, .42);
+  --edge1: rgba(255, 255, 255, 1);
+  --edge2: rgba(110, 140, 215, .30);
+  --edge3: rgba(255, 255, 255, .85);
+  --chip: rgba(255, 255, 255, .62);
+  --line: rgba(30, 60, 130, .16);
+  --shadow: 0 34px 60px -30px rgba(20, 60, 150, .38), 0 2px 10px rgba(20, 60, 150, .08);
+  --b1: rgba(40, 120, 255, .40);
+  --b2: rgba(60, 200, 255, .38);
+  --b3: rgba(120, 120, 255, .32);
+  --b4: rgba(255, 205, 110, .46);
+  --b5: rgba(255, 130, 110, .26);
+  --blur: 20px;
+  --spot: rgba(255, 255, 255, .95);
+  --stamp: #D23A2E;
+  --num-1: #0A3E96;
+  --num-2: #0A66D1;
+  --intro-bg: radial-gradient(70% 60% at 50% 45%, rgba(255, 255, 255, .55), rgba(214, 228, 255, .88) 72%);
+  --halo-ink: #E0A526;
+  --bar-before: rgba(30, 60, 130, .35);
+  --float-bg: linear-gradient(135deg, rgba(255, 255, 255, .9), rgba(255, 255, 255, .62));
+}
+
+/* ==========================================================
+   Dasar
+   ========================================================== */
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; -webkit-text-size-adjust: 100%; }
+html.intro-lock { overflow: hidden; }
+body {
+  margin: 0; min-height: 100vh;
+  background: var(--bg); color: var(--text);
+  font-family: var(--font-ui); font-size: 1rem; line-height: 1.6;
+  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+  overflow-x: clip;
+  transition: background-color .5s, color .5s;
+}
+img, video, svg { display: block; max-width: 100%; }
+a { color: var(--accent); text-underline-offset: .22em; }
+p { margin: 0 0 1em; text-wrap: pretty; }
+h1, h2, h3, h4 { margin: 0; text-wrap: balance; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 8px; }
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+.skip {
+  position: fixed; left: -999px; top: 10px; z-index: 2000;
+  padding: 10px 16px; border-radius: 999px; background: var(--strong); color: var(--bg);
+  font-weight: 700; font-size: .9rem; text-decoration: none;
+}
+.skip:focus { left: 10px; }
+
+/* Latar: cahaya aurora yang bergerak pelan + butiran halus */
+.aurora { position: fixed; inset: 0; z-index: -2; overflow: hidden; background: var(--bg); transition: background-color .5s; }
+.aurora .b { position: absolute; border-radius: 50%; will-change: transform; }
+.b1 { width: 74vmax; height: 74vmax; left: -22vmax; top: -30vmax; background: radial-gradient(closest-side, var(--b1), transparent 72%); animation: drift1 30s ease-in-out infinite alternate; }
+.b2 { width: 62vmax; height: 62vmax; right: -20vmax; top: -14vmax; background: radial-gradient(closest-side, var(--b2), transparent 72%); animation: drift2 34s ease-in-out infinite alternate; }
+.b3 { width: 70vmax; height: 70vmax; right: -24vmax; bottom: -34vmax; background: radial-gradient(closest-side, var(--b3), transparent 72%); animation: drift3 38s ease-in-out infinite alternate; }
+.b4 { width: 46vmax; height: 46vmax; left: 38vmax; top: 6vmax; background: radial-gradient(closest-side, var(--b4), transparent 70%); animation: drift4 26s ease-in-out infinite alternate; }
+.b5 { width: 52vmax; height: 52vmax; left: -18vmax; bottom: -22vmax; background: radial-gradient(closest-side, var(--b5), transparent 70%); animation: drift5 32s ease-in-out infinite alternate; }
+@keyframes drift1 { to { transform: translate3d(14vmax, 10vmax, 0) scale(1.12); } }
+@keyframes drift2 { to { transform: translate3d(-12vmax, 14vmax, 0) scale(1.08); } }
+@keyframes drift3 { to { transform: translate3d(-16vmax, -10vmax, 0) scale(1.1); } }
+@keyframes drift4 { to { transform: translate3d(-10vmax, 12vmax, 0) scale(1.2); } }
+@keyframes drift5 { to { transform: translate3d(14vmax, -8vmax, 0) scale(1.1); } }
+.grain {
+  position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: .05;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+.progress { position: fixed; left: 0; right: 0; top: 0; height: 3px; z-index: 90; pointer-events: none; }
+.progress i { display: block; height: 100%; transform-origin: 0 50%; transform: scaleX(0); background: linear-gradient(90deg, var(--cyan), var(--gold)); box-shadow: 0 0 14px rgba(255, 217, 138, .7); }
+
+/* ==========================================================
+   Kaca
+   Lapisan tembus pandang yang bertumpuk: gambaran tema skripsi
+   (digital layering) sekaligus bahasa visual halaman ini.
+   ========================================================== */
+.glass {
+  position: relative; isolation: isolate;
+  border-radius: var(--r);
+  background: linear-gradient(135deg, var(--g1), var(--g2) 62%, var(--g1));
+  box-shadow: var(--shadow), inset 0 1px 0 var(--edge3);
+}
+/* Blur latar hanya dipakai di elemen yang benar-benar menumpuk di atas konten lain. */
+.nav, .menu, .float, .toast, .sambutan__skip, .hello-chip, .video {
+  -webkit-backdrop-filter: blur(var(--blur)) saturate(1.5);
+  backdrop-filter: blur(var(--blur)) saturate(1.5);
+}
+.glass::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; padding: 1px; pointer-events: none;
+  background: linear-gradient(140deg, var(--edge1), var(--edge2) 34%, transparent 58%, var(--edge2) 80%, var(--edge3));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+}
+.glass::after {
+  content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none;
+  background: radial-gradient(460px circle at var(--mx, 50%) var(--my, 0%), var(--spot), transparent 42%);
+  opacity: 0; transition: opacity .35s;
+}
+.glass:hover::after { opacity: .5; }
+
+/* ==========================================================
+   Tombol dan chip
+   ========================================================== */
+.btn {
+  position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: 48px; padding: 0 24px; border: 0; border-radius: 999px;
+  font: 700 .95rem/1 var(--font-ui); letter-spacing: -.005em;
+  color: var(--strong); text-decoration: none; cursor: pointer;
+  transition: box-shadow .3s, background-color .3s, border-color .3s, translate .2s ease-out;
+}
+.btn--primary {
+  color: #1D1300;
+  background: linear-gradient(135deg, #FFEBB6, #FFC95E 58%, #F2A93B);
+  box-shadow: 0 12px 32px -10px rgba(255, 190, 80, .6), inset 0 1px 0 rgba(255, 255, 255, .75);
+}
+.btn--primary:hover { box-shadow: 0 18px 44px -10px rgba(255, 190, 80, .85), inset 0 1px 0 rgba(255, 255, 255, .85); }
+.btn--glass {
+  background: var(--chip); color: var(--strong);
+  border: 1px solid var(--line);
+  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+}
+.btn--glass:hover { border-color: rgba(255, 217, 138, .75); box-shadow: 0 10px 30px -10px rgba(255, 201, 94, .5); }
+.icon-btn {
+  width: 40px; height: 40px; display: grid; place-items: center; flex: none;
+  border-radius: 50%; border: 1px solid transparent; background: transparent; color: var(--strong); cursor: pointer;
+  transition: background-color .25s, border-color .25s;
+}
+.icon-btn:hover { background: var(--chip); border-color: var(--line); }
+.icon { width: 20px; height: 20px; }
+.icon--sun { display: none; }
+:root[data-theme="dark"] .icon--sun { display: block; }
+:root[data-theme="dark"] .icon--moon { display: none; }
+
+/* ==========================================================
+   Sambutan: "Halo", lalu "Selamat datang"
+   ========================================================== */
+.sambutan { display: none; }
+.js .sambutan {
+  position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; overflow: hidden; text-align: center;
+  background: var(--intro-bg);
+  -webkit-backdrop-filter: blur(26px) saturate(1.4); backdrop-filter: blur(26px) saturate(1.4);
+  transition: opacity .9s var(--ease), -webkit-backdrop-filter .9s var(--ease), backdrop-filter .9s var(--ease), visibility 0s linear .9s;
+}
+.sambutan.is-leaving { opacity: 0; visibility: hidden; pointer-events: none; -webkit-backdrop-filter: blur(0px); backdrop-filter: blur(0px); }
+.sambutan__halo { position: absolute; width: min(80vmin, 580px); aspect-ratio: 1; display: grid; place-items: center; pointer-events: none; }
+.sambutan__halo i {
+  position: absolute; inset: 0; border-radius: 50%; opacity: 0; transform: scale(.35);
+  border: 1px solid rgba(255, 217, 138, .6);
+  box-shadow: 0 0 60px rgba(255, 201, 94, .25), inset 0 0 60px rgba(255, 201, 94, .12);
+}
+.sambutan.is-playing .sambutan__halo i { animation: halo-riak 3s cubic-bezier(.2, .6, .2, 1) infinite; }
+.sambutan__halo i:nth-child(2) { animation-delay: .9s; }
+.sambutan__halo i:nth-child(3) { animation-delay: 1.8s; }
+@keyframes halo-riak { 0% { opacity: 0; transform: scale(.35); } 16% { opacity: .95; } 100% { opacity: 0; transform: scale(1.22); } }
+.sambutan__halo b {
+  position: absolute; inset: 15%; border-radius: 50%; overflow: hidden;
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 3px), #000 calc(100% - 2px));
+  mask: radial-gradient(farthest-side, transparent calc(100% - 3px), #000 calc(100% - 2px));
+  filter: drop-shadow(0 0 14px rgba(255, 217, 138, .85));
+}
+.sambutan__halo b::before {
+  content: ""; position: absolute; inset: 0;
+  background: conic-gradient(from 0deg, transparent 0 48%, rgba(255, 217, 138, 0) 50%, var(--halo-ink) 82%, #fff 93%, transparent 100%);
+  animation: putar 2.8s linear infinite;
+}
+.sambutan__stage { position: relative; display: grid; justify-items: center; padding: 0 var(--gutter); }
+.sambutan__hello, .sambutan__welcome { grid-row: 1; grid-column: 1; }
+.sambutan__hello {
+  display: flex; margin: 0; font-weight: 800; font-size: clamp(5rem, 19vw, 12rem); line-height: 1; letter-spacing: -.05em;
+  color: var(--strong); text-shadow: 0 0 70px rgba(255, 217, 138, .38);
+}
+.sambutan__hello span { display: inline-block; opacity: 0; }
+.sambutan.is-playing .sambutan__hello span { animation: huruf-masuk .95s var(--ease) both; animation-delay: calc(.3s + var(--i) * .09s); }
+.sambutan.is-playing .sambutan__hello { animation: fase-keluar .6s ease-in 1.5s both; }
+.sambutan__welcome {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 0 .28em; margin: 0;
+  font-weight: 800; font-size: clamp(2.8rem, 10vw, 6.6rem); line-height: 1.02; letter-spacing: -.045em; color: var(--strong);
+  text-shadow: 0 0 60px rgba(255, 217, 138, .3);
+}
+.sambutan__welcome .w { display: inline-block; opacity: 0; }
+.sambutan.is-playing .sambutan__welcome .w { animation: kata-masuk 1s var(--ease) both; animation-delay: calc(1.8s + var(--i) * .13s); }
+.sambutan__sub { grid-row: 2; grid-column: 1; margin: 1.4rem 0 0; font-size: clamp(1rem, 2.4vw, 1.35rem); font-weight: 600; color: var(--muted); opacity: 0; }
+.sambutan.is-playing .sambutan__sub { animation: kata-masuk 1s var(--ease) 2.45s both; }
+@keyframes huruf-masuk { from { opacity: 0; transform: translateY(42%) scale(.9); filter: blur(16px); } to { opacity: 1; transform: none; filter: blur(0); } }
+@keyframes kata-masuk { from { opacity: 0; transform: translateY(40%) scale(.96); filter: blur(16px); } to { opacity: 1; transform: none; filter: blur(0); } }
+@keyframes fase-keluar { to { opacity: 0; transform: translateY(-26px) scale(1.05); filter: blur(18px); } }
+.sambutan__bar { position: absolute; left: 50%; bottom: clamp(28px, 7vh, 64px); width: 160px; height: 3px; margin-left: -80px; border-radius: 3px; background: var(--line); overflow: hidden; }
+.sambutan__bar i { display: block; height: 100%; transform-origin: 0 50%; transform: scaleX(0); background: linear-gradient(90deg, var(--cyan), var(--gold)); }
+.sambutan.is-playing .sambutan__bar i { animation: isi-bar 3.7s linear both; }
+@keyframes isi-bar { to { transform: scaleX(1); } }
+.sambutan__skip {
+  position: absolute; top: clamp(16px, 3vh, 28px); right: clamp(16px, 3vw, 32px);
+  padding: 10px 20px; border: 0; border-radius: 999px; cursor: pointer;
+  font: 700 .88rem/1 var(--font-ui); color: var(--strong);
+}
+
+/* ==========================================================
+   Navigasi kapsul
+   ========================================================== */
+.nav-wrap { position: fixed; top: 14px; left: 0; right: 0; z-index: 60; display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 0 12px; pointer-events: none; }
+.nav { pointer-events: auto; width: min(960px, 100%); display: flex; align-items: center; gap: 12px; padding: 8px 10px 8px 10px; border-radius: 999px; --blur: 18px; }
+.nav__brand { display: flex; align-items: center; gap: 10px; flex: none; color: var(--strong); text-decoration: none; font-weight: 700; font-size: .95rem; padding-right: 6px; }
+.nav__mark {
+  width: 36px; height: 36px; display: grid; place-items: center; border-radius: 12px;
+  background: linear-gradient(140deg, #2F8BFF, #0A4FB5); color: #fff; font-weight: 800; font-size: .74rem; letter-spacing: .02em;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .45), 0 6px 18px -6px rgba(10, 95, 208, .85);
+}
+.nav__center { position: relative; margin: 0 auto; }
+.nav__links { position: relative; display: flex; list-style: none; margin: 0; padding: 4px; gap: 2px; border-radius: 999px; background: rgba(255, 255, 255, .04); }
+.nav__links a {
+  position: relative; z-index: 1; display: block; padding: 8px 12px; border-radius: 999px;
+  color: var(--muted); font-size: .86rem; font-weight: 600; text-decoration: none; transition: color .25s;
+}
+.nav__links a:hover, .nav__links a[aria-current="true"] { color: var(--strong); }
+.nav__pill {
+  position: absolute; z-index: 0; top: 4px; bottom: 4px; left: 0; width: 0; border-radius: 999px; opacity: 0; pointer-events: none;
+  background: linear-gradient(135deg, rgba(255, 255, 255, .22), rgba(255, 255, 255, .08));
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .2), 0 6px 20px -8px rgba(255, 217, 138, .45);
+  transition: transform .45s var(--ease), width .45s var(--ease), opacity .3s;
+}
+:root[data-theme="light"] .nav__pill { background: linear-gradient(135deg, rgba(255, 255, 255, .95), rgba(255, 255, 255, .55)); box-shadow: inset 0 0 0 1px rgba(110, 140, 215, .3), 0 6px 18px -8px rgba(20, 60, 150, .35); }
+.nav__actions { display: flex; align-items: center; gap: 4px; flex: none; }
+.nav__menu-btn { display: none; }
+.menu { pointer-events: auto; width: min(960px, 100%); padding: 10px; display: grid; gap: 2px; }
+.menu a { padding: 14px 18px; border-radius: 14px; color: var(--text); font-weight: 600; text-decoration: none; }
+.menu a:hover { background: var(--chip); }
+
+/* ==========================================================
+   Hero
+   ========================================================== */
+.hero { position: relative; overflow-x: clip; min-height: 100svh; display: flex; flex-direction: column; justify-content: center; padding: clamp(110px, 16vh, 150px) 0 clamp(36px, 7vh, 72px); }
+.hero__inner { width: min(var(--wrap), 100% - 2 * var(--gutter)); margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
+.hero__copy { min-width: 0; }
+.hello-chip { display: inline-flex; align-items: center; gap: 10px; padding: 9px 18px 9px 14px; border-radius: 999px; font-size: .88rem; font-weight: 600; color: var(--strong); --blur: 16px; }
+.hello-chip .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--gold); animation: denyut 2.2s infinite; }
+@keyframes denyut { 0% { box-shadow: 0 0 0 0 rgba(255, 217, 138, .75); } 70%, 100% { box-shadow: 0 0 0 12px rgba(255, 217, 138, 0); } }
+.hero__name { margin: .55em 0 .22em; font-weight: 800; font-size: clamp(2.6rem, 6vw, 5rem); line-height: .98; letter-spacing: -.045em; color: var(--strong); }
+.hero__name span {
+  display: block; padding-bottom: .04em;
+  background: linear-gradient(105deg, var(--strong) 0 44%, #FFE3A0 50%, var(--strong) 56% 100%);
+  background-size: 300% 100%; background-position: 100% 0;
+  -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent;
+}
+:root[data-theme="light"] .hero__name span { background-image: linear-gradient(105deg, var(--strong) 0 44%, #E3A21A 50%, var(--strong) 56% 100%); }
+.hero__role { margin: 0 0 1.3rem; font-size: 1.15rem; font-weight: 700; color: var(--accent); }
+.hero__lead { max-width: 33rem; margin: 0; font-family: var(--font-read); font-size: clamp(1.06rem, .5vw + 1rem, 1.24rem); line-height: 1.68; color: var(--text); }
+.hero__actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 2rem 0 0; }
+
+.hero__visual { position: relative; width: min(100%, 470px); margin-inline: auto; padding: 6% 8%; }
+.portrait { position: relative; aspect-ratio: 4 / 5; transform: perspective(1000px) rotateY(calc(var(--px, 0) * 7deg)) rotateX(calc(var(--py, 0) * -6deg)); transition: transform .25s ease-out; }
+.portrait__aura {
+  position: absolute; inset: -16%; border-radius: 50%; opacity: .78; filter: blur(48px);
+  background: conic-gradient(from 0deg, #FFD98A, #6FE3FF, #3C8DFF, #FF7A6B, #FFD98A);
+  animation: putar 20s linear infinite;
+}
+:root[data-theme="light"] .portrait__aura { opacity: .6; }
+@keyframes putar { to { transform: rotate(360deg); } }
+.portrait__ring {
+  position: absolute; inset: -14px; padding: 2px; pointer-events: none; overflow: hidden;
+  border-radius: 50% 50% 46px 46px / 40% 40% 46px 46px;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  filter: drop-shadow(0 0 10px rgba(255, 217, 138, .75));
+}
+.portrait__ring::before {
+  content: ""; position: absolute; left: 50%; top: 50%; width: 170%; aspect-ratio: 1; margin: -85% 0 0 -85%;
+  background: conic-gradient(from 0deg, rgba(255, 217, 138, 0) 0 35%, rgba(255, 217, 138, .9) 62%, #fff 74%, rgba(255, 217, 138, 0) 88%);
+  animation: putar 7s linear infinite;
+}
+.portrait__frame {
+  position: absolute; inset: 0; overflow: hidden; background: #0055A5;
+  border-radius: 50% 50% 36px 36px / 40% 40% 36px 36px;
+  border: 1px solid rgba(255, 255, 255, .4);
+  box-shadow: 0 0 0 8px rgba(255, 255, 255, .06), 0 40px 80px -30px rgba(0, 30, 100, .85), inset 0 0 40px rgba(255, 255, 255, .08);
+}
+.portrait__frame img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; }
+.portrait__frame::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(255, 255, 255, .16), transparent 28%, transparent 70%, rgba(4, 9, 22, .35)); pointer-events: none; }
+
+.float { position: absolute; z-index: 3; padding: 14px 18px; border-radius: 20px; --blur: 16px; background: var(--float-bg); translate: calc(var(--px, 0) * var(--depth, 1) * -24px) calc(var(--py, 0) * var(--depth, 1) * -18px); transition: translate .25s ease-out; }
+.float__in { animation: melayang 7s ease-in-out infinite alternate; }
+@keyframes melayang { from { transform: translateY(-6px); } to { transform: translateY(8px); } }
+.float b { display: block; font-size: 1.75rem; font-weight: 800; letter-spacing: -.035em; line-height: 1.1; color: var(--strong); }
+.float small { display: block; font-size: .76rem; font-weight: 600; color: var(--muted); line-height: 1.35; }
+.float--ipk { left: -2%; top: 15%; --depth: .7; }
+.float--lulus { right: -6%; top: 53%; --depth: 1.1; padding: 14px 12px 14px 18px; }
+.float--lulus .float__in { animation-delay: -2s; }
+.float__in--row { display: flex; align-items: center; gap: 8px; }
+.float--lulus b { font-size: 1.32rem; letter-spacing: -.03em; white-space: nowrap; }
+.float--kampus { left: 1%; bottom: 5%; --depth: .85; max-width: 210px; }
+.float--kampus .float__in { animation-delay: -4s; }
+.float--kampus b { font-size: 1.02rem; letter-spacing: -.015em; }
+.stamp { flex: none; width: 78px; height: 78px; margin: -8px -4px -8px 0; color: var(--stamp); rotate: -14deg; pointer-events: none; }
+:root[data-theme="light"] .stamp { mix-blend-mode: multiply; }
+
+.stats { width: min(var(--wrap), 100% - 2 * var(--gutter)); margin: clamp(36px, 7vh, 70px) auto 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 8px 6px; }
+.stat { position: relative; padding: 20px 24px; }
+.stat + .stat::before { content: ""; position: absolute; left: 0; top: 22%; bottom: 22%; width: 1px; background: var(--line); }
+.stat b { display: block; font-size: clamp(1.9rem, 3.4vw, 2.7rem); font-weight: 800; letter-spacing: -.04em; line-height: 1.05; color: var(--strong); font-variant-numeric: tabular-nums; }
+.stat span { display: block; margin-top: 6px; font-size: .85rem; font-weight: 500; line-height: 1.4; color: var(--muted); }
+
+/* Animasi masuk hero (setelah sambutan) */
+.js:not(.intro-done) .hero-anim { opacity: 0; }
+.js.intro-done .hero-anim { animation: naik 1s var(--ease) both; animation-delay: calc(var(--d, 0) * 1s); }
+@keyframes naik { from { opacity: 0; transform: translateY(26px); filter: blur(8px); } to { opacity: 1; transform: none; filter: none; } }
+.js.intro-done .hero__name span { animation: kilau 2.4s var(--ease) 1.2s both; }
+@keyframes kilau { from { background-position: 100% 0; } to { background-position: 0% 0; } }
+
+/* ==========================================================
+   Bagian
+   ========================================================== */
+.section { position: relative; width: min(var(--wrap), 100% - 2 * var(--gutter)); margin: 0 auto; padding: clamp(64px, 10vw, 120px) 0 0; }
+.section__head { margin-bottom: clamp(26px, 4vw, 46px); }
+.section__title { font-weight: 800; font-size: clamp(2.1rem, 4.6vw, 3.6rem); line-height: 1; letter-spacing: -.045em; color: var(--strong); }
+.section__title::after { content: ""; display: block; width: 68px; height: 3px; margin-top: 20px; border-radius: 3px; background: linear-gradient(90deg, var(--gold), transparent); }
+.section__sub { max-width: 58ch; margin: 1em 0 0; font-size: 1.08rem; color: var(--muted); }
+.subhead { margin: clamp(36px, 5vw, 56px) 0 18px; font-size: 1.35rem; font-weight: 800; letter-spacing: -.025em; color: var(--strong); }
+.read { font-family: var(--font-read); font-size: 1.06rem; line-height: 1.75; }
+
+.js .reveal { opacity: 0; transform: translateY(22px) scale(.992); transition: opacity .9s var(--ease), transform .9s var(--ease); transition-delay: calc(var(--d, 0) * 1s); }
+.js .reveal.in { opacity: 1; transform: none; }
+
+/* Profil */
+.about { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); gap: 18px; }
+.about__main { padding: clamp(26px, 3.6vw, 46px); }
+.about__main p:last-child { margin-bottom: 0; }
+.about__focus { display: grid; gap: 18px; }
+.focus { padding: 24px 26px; }
+.focus h3 { font-size: 1.08rem; font-weight: 800; letter-spacing: -.02em; color: var(--strong); }
+.focus p { margin: .45em 0 0; font-size: .93rem; line-height: 1.55; color: var(--muted); }
+
+/* Pengalaman */
+.timeline { position: relative; display: grid; gap: 22px; margin: 0; padding: 0; list-style: none; }
+.timeline::before { content: ""; position: absolute; left: 131px; top: 10px; bottom: 10px; width: 2px; border-radius: 2px; background: linear-gradient(180deg, transparent, var(--gold) 10%, rgba(255, 217, 138, .16) 90%, transparent); }
+.tl { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 0 38px; align-items: start; }
+.tl__type { padding-top: 26px; text-align: right; font-size: .9rem; font-weight: 700; color: var(--muted); }
+.tl__card { padding: 26px 30px 24px; }
+.tl__dot { position: absolute; left: -26px; top: 31px; width: 14px; height: 14px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 5px rgba(255, 217, 138, .18), 0 0 24px rgba(255, 217, 138, .75); }
+.tl__card h3 { font-size: 1.3rem; font-weight: 800; line-height: 1.25; letter-spacing: -.025em; color: var(--strong); }
+.tl__org { margin: .4em 0 1em; font-size: .92rem; line-height: 1.5; color: var(--muted); }
+.tl__list { margin: 0; padding: 0; list-style: none; }
+.tl__list li { position: relative; padding-left: 1.25em; margin: .55em 0; font-family: var(--font-read); font-size: 1.02rem; line-height: 1.65; }
+.tl__list li::before { content: ""; position: absolute; left: 0; top: .7em; width: .55em; height: 2px; border-radius: 2px; background: var(--gold); }
+
+/* Penelitian */
+.paper { padding: clamp(26px, 3.8vw, 52px); }
+.paper__kind { margin: 0 0 14px; font-size: .88rem; font-weight: 600; color: var(--muted); }
+.paper__title { max-width: 24em; font-size: clamp(1.55rem, 3vw, 2.4rem); font-weight: 800; line-height: 1.16; letter-spacing: -.035em; color: var(--strong); }
+.paper__alt { max-width: 62ch; margin: .8em 0 .9em; font-family: var(--font-read); font-style: italic; color: var(--muted); }
+.paper__authors { margin: 0 0 1.6em; font-size: .9rem; font-weight: 600; line-height: 1.55; text-wrap: balance; }
+.paper__text { columns: 2 21rem; column-gap: clamp(28px, 4vw, 60px); }
+.paper__text p { max-width: none; orphans: 3; widows: 3; }
+.paper__text p:last-child { margin-bottom: 0; }
+
+.layers { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(16px, 3vw, 44px); align-items: center; margin-top: 18px; padding: clamp(22px, 3vw, 42px); }
+.layers__scene { display: grid; place-items: center; min-height: 330px; perspective: 1200px; }
+.layers__stack { position: relative; width: min(230px, 56vw); aspect-ratio: 1; transform-style: preserve-3d; transform: rotateX(62deg) rotateZ(-38deg); transition: transform .9s var(--ease); }
+.layers:hover .layers__stack { transform: rotateX(54deg) rotateZ(-28deg); }
+.layer {
+  position: absolute; inset: 0; padding: 0; cursor: pointer; border-radius: 22px;
+  border: 1px solid rgba(255, 255, 255, .4);
+  background: linear-gradient(135deg, rgba(255, 255, 255, .2), rgba(111, 227, 255, .08));
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .06), 0 24px 34px -14px rgba(0, 0, 0, .55);
+  transform: translateZ(var(--z));
+  transition: transform .6s var(--ease), box-shadow .5s, border-color .5s;
+}
+:root[data-theme="light"] .layer { border-color: rgba(255, 255, 255, .95); background-color: rgba(120, 160, 240, .16); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .5), 0 24px 34px -14px rgba(20, 60, 150, .4); }
+.layer--1 { --z: 116px; background-image: repeating-linear-gradient(0deg, rgba(255, 255, 255, .26) 0 2px, transparent 2px 22px), linear-gradient(135deg, rgba(255, 255, 255, .2), rgba(111, 227, 255, .08)); }
+.layer--2 { --z: 58px; background-image: radial-gradient(circle, rgba(255, 255, 255, .55) 0 2.6px, transparent 3.2px), linear-gradient(135deg, rgba(255, 255, 255, .2), rgba(111, 227, 255, .08)); background-size: 30px 30px, 100% 100%; }
+.layer--3 { --z: 0px; background-image: radial-gradient(circle at 24% 30%, #FFD98A 0 6px, transparent 7px), radial-gradient(circle at 68% 22%, #FFD98A 0 6px, transparent 7px), radial-gradient(circle at 46% 58%, #FFD98A 0 6px, transparent 7px), radial-gradient(circle at 80% 72%, #FFD98A 0 6px, transparent 7px), radial-gradient(circle at 26% 82%, #FFD98A 0 6px, transparent 7px), linear-gradient(135deg, rgba(255, 255, 255, .2), rgba(111, 227, 255, .08)); }
+.layers[data-active="1"] .layer--1, .layers[data-active="2"] .layer--2, .layers[data-active="3"] .layer--3 {
+  transform: translateZ(calc(var(--z) + 30px)); border-color: rgba(255, 217, 138, .9);
+  box-shadow: 0 0 70px rgba(255, 201, 94, .5), inset 0 0 40px rgba(255, 217, 138, .2), 0 24px 34px -14px rgba(0, 0, 0, .5);
+}
+.layers__body { min-width: 0; }
+.layers__tabs { display: grid; gap: 10px; margin: 16px 0 20px; }
+.tab {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; padding: 14px 18px; text-align: left;
+  border-radius: 18px; border: 1px solid var(--line); background: var(--chip); color: var(--text); cursor: pointer; font: inherit;
+  transition: border-color .3s, background-color .3s, box-shadow .3s;
+}
+.tab b { font-weight: 800; letter-spacing: -.015em; color: var(--strong); }
+.tab span { font-size: .84rem; color: var(--muted); }
+.tab:hover { border-color: rgba(255, 217, 138, .5); }
+.tab[aria-selected="true"] { border-color: rgba(255, 217, 138, .8); background: linear-gradient(135deg, rgba(255, 217, 138, .18), rgba(255, 255, 255, .05)); box-shadow: 0 0 34px -8px rgba(255, 201, 94, .5); }
+.layers__panel { margin: 0; }
+.layers__panel h4 { font-size: 1.1rem; font-weight: 800; letter-spacing: -.02em; color: var(--strong); margin-bottom: .45em; }
+.layers__panel p { margin: 0; font-family: var(--font-read); font-size: 1.02rem; line-height: 1.7; }
+
+.dims { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 18px; }
+.dim { padding: 24px 26px; }
+.dim h4 { font-size: 1.15rem; font-weight: 800; letter-spacing: -.02em; color: var(--strong); }
+.dim p { margin: .5em 0 0; font-size: .94rem; line-height: 1.55; color: var(--muted); }
+.paper__method { margin: 18px 4px 0; font-size: .92rem; color: var(--muted); }
+
+.ledger { margin: 0; padding: 6px 28px; list-style: none; }
+.ledger li { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 0 28px; padding: 22px 0; }
+.ledger li + li { border-top: 1px solid var(--line); }
+.ledger__when { padding-top: .2em; font-size: .88rem; font-weight: 700; color: var(--muted); }
+.ledger p { max-width: 66ch; margin: 0; font-family: var(--font-read); font-size: 1.02rem; line-height: 1.65; }
+.ledger strong { font-family: var(--font-ui); font-weight: 800; color: var(--strong); }
+
+/* Studi kasus */
+.case { padding: clamp(26px, 3.8vw, 52px); }
+.case__title { max-width: 22em; font-size: clamp(1.5rem, 2.8vw, 2.2rem); font-weight: 800; line-height: 1.15; letter-spacing: -.035em; color: var(--strong); }
+.case__meta { margin: .8em 0 1em; font-size: .9rem; font-weight: 600; line-height: 1.55; color: var(--muted); }
+.case__text { max-width: 62ch; margin: 0; }
+.case__metrics { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(22px, 4vw, 60px); align-items: center; margin: 30px 0; padding: 30px 0; border-block: 1px solid var(--line); }
+.bignum { margin: 0; }
+.bignum b {
+  display: block; font-size: clamp(3.8rem, 9vw, 6.4rem); font-weight: 800; line-height: 1; letter-spacing: -.055em; font-variant-numeric: tabular-nums;
+  background: linear-gradient(135deg, var(--num-1), var(--num-2)); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent;
+}
+.bignum span { display: block; margin-top: .6em; font-size: .9rem; font-weight: 500; line-height: 1.5; color: var(--muted); }
+.range { margin: 0; font-size: .88rem; }
+.range__title { margin: 0 0 16px; font-weight: 700; font-size: .95rem; color: var(--strong); }
+.range__row, .range__axis { display: grid; grid-template-columns: 70px minmax(0, 1fr) 54px; align-items: center; column-gap: 12px; }
+.range__row { margin-bottom: 14px; }
+.range__track { position: relative; height: 20px; border-left: 1px solid var(--line); border-right: 1px solid var(--line); background: repeating-linear-gradient(to right, var(--line) 0 1px, transparent 1px calc(100% / 3)); }
+.range__bar { position: absolute; top: 4px; bottom: 4px; left: calc(var(--from) / 15 * 100%); width: calc((var(--to) - var(--from)) / 15 * 100%); border-radius: 6px; background: var(--bar-before); }
+.range__bar--after { background: linear-gradient(90deg, var(--gold), var(--gold-2)); box-shadow: 0 0 22px rgba(255, 201, 94, .65); }
+.range__value { font-weight: 800; color: var(--strong); font-variant-numeric: tabular-nums; }
+.range__axis { color: var(--muted); font-size: .78rem; }
+.range__ticks { position: relative; display: block; height: 1.5em; font-variant-numeric: tabular-nums; }
+.range__ticks span { position: absolute; top: 4px; left: calc(var(--at) * 1%); transform: translateX(-50%); }
+.case__steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; margin: 0; padding: 0; list-style: none; }
+.case__steps li { padding: 4px 26px 4px 0; }
+.case__steps li + li { padding-left: 26px; border-left: 1px solid var(--line); }
+.case__steps strong { display: block; margin-bottom: .35em; font-size: 1.02rem; font-weight: 800; letter-spacing: -.015em; color: var(--strong); }
+.case__steps p { margin: 0; font-size: .95rem; line-height: 1.6; color: var(--muted); }
+
+/* Proyek */
+.projects { display: grid; gap: 22px; }
+.project { padding: clamp(24px, 3.6vw, 50px); }
+.project h3 { font-size: clamp(1.7rem, 3.2vw, 2.5rem); font-weight: 800; letter-spacing: -.04em; line-height: 1.1; color: var(--strong); }
+.project__tag { margin: .55em 0 1.1em; font-family: var(--font-read); font-style: italic; color: var(--muted); }
+.project__text { max-width: 64ch; }
+.project__stack { max-width: 70ch; margin: 22px 0 0; font-size: .88rem; line-height: 1.7; color: var(--muted); }
+.flow { display: grid; grid-template-columns: minmax(0, 1fr) 56px minmax(0, 1fr) 56px minmax(0, 1.15fr); align-items: stretch; margin: 26px 0 0; }
+.flow__node { padding: 16px 18px; border-radius: 18px; border: 1px solid var(--line); background: var(--chip); font-size: .9rem; line-height: 1.5; }
+.flow__node strong { display: block; font-weight: 800; color: var(--strong); }
+.flow__node span { display: block; color: var(--muted); }
+.flow__node span + strong { margin-top: 10px; }
+.flow__link { align-self: center; height: 2px; border-radius: 2px; background: linear-gradient(90deg, transparent, var(--gold), transparent); background-size: 200% 100%; animation: alir 2.2s linear infinite; }
+@keyframes alir { to { background-position: -200% 0; } }
+.video { margin: 26px 0 0; padding: 10px; border-radius: 26px; }
+.video video { width: 100%; aspect-ratio: 16 / 9; border-radius: 17px; background: #000; }
+.video figcaption { margin: 12px 8px 4px; max-width: 74ch; font-size: .85rem; line-height: 1.55; color: var(--muted); }
+
+/* Keahlian */
+.skills { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 18px; }
+.skill { padding: 26px 26px 24px; }
+.skill--a, .skill--b { grid-column: span 3; }
+.skill--c { grid-column: span 2; }
+.skill--d { grid-column: span 4; }
+.skill h3 { margin-bottom: 16px; font-size: 1.12rem; font-weight: 800; letter-spacing: -.02em; color: var(--strong); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.chip { padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--chip); font-size: .88rem; font-weight: 600; line-height: 1.3; transition: transform .25s var(--ease), border-color .25s, box-shadow .25s; }
+.chip:hover { transform: translateY(-2px); border-color: rgba(255, 217, 138, .7); box-shadow: 0 8px 24px -10px rgba(255, 201, 94, .6); }
+
+/* Pendidikan */
+.edu { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 18px; align-items: start; }
+.degree { padding: clamp(24px, 3.2vw, 40px); }
+.degree h3 { font-size: 1.55rem; font-weight: 800; letter-spacing: -.03em; line-height: 1.2; color: var(--strong); }
+.degree__meta { margin: .6em 0 1em; font-size: .92rem; font-weight: 600; line-height: 1.55; color: var(--muted); }
+.degree p:last-child { margin-bottom: 0; }
+
+/* Kontak */
+.contact { padding: clamp(30px, 5vw, 72px); overflow: hidden; }
+.contact__halo { position: absolute; z-index: -1; right: -12%; top: -50%; width: 70%; aspect-ratio: 1; border-radius: 50%; pointer-events: none; background: radial-gradient(closest-side, rgba(255, 201, 94, .3), rgba(111, 227, 255, .12) 55%, transparent 72%); animation: denyut-halo 7s ease-in-out infinite alternate; }
+@keyframes denyut-halo { to { transform: scale(1.15); opacity: .75; } }
+.contact__lead { max-width: 26em; font-size: clamp(1.4rem, 2.8vw, 2.1rem); font-weight: 800; line-height: 1.2; letter-spacing: -.035em; color: var(--strong); }
+.contact__mail { display: inline-block; max-width: 100%; margin: .7em 0 0; font-size: clamp(1.5rem, 4.6vw, 3.2rem); font-weight: 800; line-height: 1.15; letter-spacing: -.04em; color: var(--strong); text-decoration-color: var(--gold); text-decoration-thickness: 3px; text-underline-offset: .2em; overflow-wrap: anywhere; }
+.contact__mail:hover { color: var(--accent); }
+.contact__note { max-width: 54ch; margin: 1.2em 0 0; font-family: var(--font-read); color: var(--text); }
+.contact__actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 1.6rem 0 0; }
+.contact__meta { margin: 1.8rem 0 0; font-size: .92rem; line-height: 1.7; color: var(--muted); }
+
+#gerak.is-off { opacity: .6; }
+.toast { position: fixed; left: 14px; bottom: 14px; z-index: 70; display: grid; gap: 12px; max-width: min(390px, calc(100% - 28px)); padding: 16px 18px; border-radius: 22px; font-size: .88rem; line-height: 1.5; color: var(--text); }
+.toast p { margin: 0; }
+.toast__actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.toast .btn { min-height: 40px; padding: 0 16px; font-size: .84rem; }
+.footer { width: min(var(--wrap), 100% - 2 * var(--gutter)); margin: clamp(64px, 9vw, 110px) auto 0; padding: 26px 0 48px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; border-top: 1px solid var(--line); font-size: .88rem; color: var(--muted); }
+.footer nav { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+.footer a, .footer button { padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; text-decoration: underline; text-underline-offset: .22em; }
+.footer a:hover, .footer button:hover { color: var(--strong); }
+
+/* Penyetelan jarak huruf: judul kecil tidak boleh terlalu rapat */
+h3, h4 { word-spacing: .05em; }
+.subhead, .tl__card h3, .focus h3, .dim h4, .skill h3, .layers__panel h4, .degree h3, .case__steps strong, .flow__node strong { letter-spacing: -.01em; }
+.tab b { letter-spacing: 0; }
+.paper__title, .case__title, .contact__lead { letter-spacing: -.025em; }
+.project h3, .contact__mail { letter-spacing: -.03em; }
+
+/* ==========================================================
+   Responsif
+   ========================================================== */
+@media (max-width: 1080px) {
+  .nav__links a { padding: 8px 9px; font-size: .82rem; }
+}
+@media (max-width: 960px) {
+  .nav__center { display: none; }
+  .nav__menu-btn { display: grid; }
+  .nav__actions { margin-left: auto; }
+  .hero__inner { grid-template-columns: minmax(0, 1fr); }
+  .hero__visual { order: -1; width: min(100%, 400px); }
+  .hero { min-height: 0; }
+  .about, .layers, .edu, .case__metrics { grid-template-columns: minmax(0, 1fr); }
+  .layers__scene { min-height: 280px; }
+  .skills { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .skill--a, .skill--b, .skill--c, .skill--d { grid-column: auto; }
+  .skill--d { grid-column: 1 / -1; }
+}
+@media (max-width: 760px) {
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stat:nth-child(3)::before { display: none; }
+  .stat:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .dims, .case__steps { grid-template-columns: minmax(0, 1fr); }
+  .case__steps li, .case__steps li + li { padding: 16px 0; border-left: 0; }
+  .case__steps li + li { border-top: 1px solid var(--line); }
+  .timeline::before { left: 6px; }
+  .tl { grid-template-columns: minmax(0, 1fr); padding-left: 30px; gap: 8px; }
+  .tl__type { padding: 0; text-align: left; }
+  .tl__dot { left: -31px; top: 28px; }
+  .tl__card { padding: 22px 22px 20px; }
+  .ledger { padding: 4px 22px; }
+  .ledger li { grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 18px 0; }
+  .flow { grid-template-columns: minmax(0, 1fr); }
+  .flow__link { width: 2px; height: 28px; justify-self: center; background: linear-gradient(180deg, transparent, var(--gold), transparent); background-size: 100% 200%; animation: alir-v 2.2s linear infinite; }
+  @keyframes alir-v { to { background-position: 0 -200%; } }
+  .skills { grid-template-columns: minmax(0, 1fr); }
+  .skill--d { grid-column: auto; }
+}
+@media (max-width: 520px) {
+  .nav__name { display: none; }
+  .hero__visual { width: min(100%, 330px); padding: 4% 6%; }
+  .float { padding: 11px 14px; border-radius: 16px; }
+  .float b { font-size: 1.3rem; }
+  .float--ipk { left: -6%; top: 8%; }
+  .float--lulus { top: auto; bottom: 3%; right: -4%; }
+  .float--kampus { display: none; }
+  .stamp { width: 62px; height: 62px; margin: -6px -2px -6px 0; }
+  .float--lulus b { font-size: 1.1rem; }
+  .btn { padding: 0 20px; }
+  .range__row, .range__axis { grid-template-columns: 62px minmax(0, 1fr) 46px; column-gap: 8px; }
+}
+
+/* ==========================================================
+   Gerak minimal dan pengaman
+   ========================================================== */
+/* Gerak dikurangi: tidak ada gerakan berulang atau perpindahan. Sambutan dan kemunculan hanya memudar. */
+.reduce-motion { scroll-behavior: auto; }
+.reduce-motion .aurora .b,
+.reduce-motion .portrait__aura,
+.reduce-motion .portrait__ring::before,
+.reduce-motion .sambutan__halo b::before,
+.reduce-motion .float__in,
+.reduce-motion .hello-chip .dot,
+.reduce-motion .flow__link,
+.reduce-motion .contact__halo,
+.reduce-motion .sambutan__halo i { animation: none; }
+.reduce-motion .sambutan__halo i { opacity: .3; transform: scale(.82); }
+.reduce-motion .portrait { transform: none; transition: none; }
+.reduce-motion .float { translate: none; transition: none; }
+.reduce-motion .layers__stack, .reduce-motion .layer, .reduce-motion .btn, .reduce-motion .chip { transition: none; }
+.reduce-motion .sambutan.is-playing .sambutan__hello span { animation: pudar-masuk .7s ease both; animation-delay: calc(.2s + var(--i) * .1s); }
+.reduce-motion .sambutan.is-playing .sambutan__hello { animation: pudar-keluar .5s ease 1.5s both; }
+.reduce-motion .sambutan.is-playing .sambutan__welcome .w { animation: pudar-masuk .8s ease both; animation-delay: calc(1.8s + var(--i) * .15s); }
+.reduce-motion .sambutan.is-playing .sambutan__sub { animation: pudar-masuk .8s ease 2.4s both; }
+@keyframes pudar-masuk { from { opacity: 0; } to { opacity: 1; } }
+@keyframes pudar-keluar { to { opacity: 0; } }
+.reduce-motion.js .reveal { transform: none; transition: opacity .7s ease; }
+.js.reduce-motion.intro-done .hero-anim { animation: pudar-masuk .8s ease both; animation-delay: calc(var(--d, 0) * 1s); }
+.js.reduce-motion.intro-done .hero__name span { animation: none; }
+/* Tanpa JavaScript: tetap hormati preferensi sistem */
+@media (prefers-reduced-motion: reduce) {
+  html:not(.js) *, html:not(.js) *::before, html:not(.js) *::after { animation: none !important; transition: none !important; }
+}
+.no-anim .reveal, .no-anim .hero-anim { opacity: 1 !important; transform: none !important; filter: none !important; animation: none !important; }
+.no-anim .sambutan { display: none !important; }
+.no-anim .hero__name span { background: none; color: var(--strong); -webkit-text-fill-color: currentColor; }
+
+@media print {
+  .sambutan, .nav-wrap, .aurora, .grain, .progress, .btn, .video, .footer nav { display: none !important; }
+  html, body { background: #fff !important; color: #000 !important; }
+  .glass { background: none !important; box-shadow: none !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+  .js .reveal, .js:not(.intro-done) .hero-anim { opacity: 1 !important; transform: none !important; }
+  .hero { min-height: 0; padding-top: 24px; }
+  * { color: #000 !important; -webkit-text-fill-color: #000 !important; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#konten">Lewati ke konten</a>
+<div class="progress" aria-hidden="true"><i></i></div>
+<div class="aurora" aria-hidden="true"><i class="b b1"></i><i class="b b2"></i><i class="b b3"></i><i class="b b4"></i><i class="b b5"></i></div>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ===================== Sambutan ===================== -->
+<div class="sambutan" id="sambutan" role="dialog" aria-modal="true" aria-label="Sambutan">
+  <div class="sambutan__halo" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
+  <div class="sambutan__stage">
+    <p class="sambutan__hello" aria-hidden="true"><span style="--i:0">H</span><span style="--i:1">a</span><span style="--i:2">l</span><span style="--i:3">o</span></p>
+    <p class="sambutan__welcome" aria-hidden="true"><span class="w" style="--i:0">Selamat</span><span class="w" style="--i:1">datang</span></p>
+    <p class="sambutan__sub" aria-hidden="true">di portofolio Laurensius Dwi Juniansyah</p>
+    <p class="sr-only">Halo, selamat datang di portofolio Laurensius Dwi Juniansyah.</p>
+  </div>
+  <div class="sambutan__bar" aria-hidden="true"><i></i></div>
+  <button class="sambutan__skip glass" type="button" id="lewati">Lewati</button>
+</div>
+
+<!-- ===================== Navigasi ===================== -->
+<header class="nav-wrap" id="nav-wrap">
+  <nav class="nav glass" aria-label="Navigasi utama">
+    <a class="nav__brand" href="#atas" aria-label="Laurensius Dwi Juniansyah, kembali ke atas">
+      <span class="nav__mark" aria-hidden="true">LDJ</span>
+      <span class="nav__name">Laurensius</span>
+    </a>
+    <div class="nav__center" id="nav-center">
+      <span class="nav__pill" id="nav-pill" aria-hidden="true"></span>
+      <ul class="nav__links">
+        <li><a href="#profil">Profil</a></li>
+        <li><a href="#pengalaman">Pengalaman</a></li>
+        <li><a href="#penelitian">Penelitian</a></li>
+        <li><a href="#studi-kasus">Studi kasus</a></li>
+        <li><a href="#proyek">Proyek</a></li>
+        <li><a href="#keahlian">Keahlian</a></li>
+        <li><a href="#pendidikan">Pendidikan</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </div>
+    <div class="nav__actions">
+      <button class="icon-btn" id="gerak" type="button" aria-pressed="true" aria-label="Kurangi animasi" title="Animasi">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 3l1.7 4.6 4.6 1.7-4.6 1.7L11 15.6l-1.7-4.6-4.6-1.7 4.6-1.7L11 3z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M18 14.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8.8-2z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="icon-btn" id="tema" type="button" aria-pressed="false" aria-label="Ganti ke mode terang" title="Ganti tema">
+        <svg class="icon icon--moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        <svg class="icon icon--sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+      <button class="icon-btn nav__menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Buka menu" title="Menu">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </nav>
+  <div class="menu glass" id="menu" hidden>
+    <a href="#profil">Profil</a>
+    <a href="#pengalaman">Pengalaman</a>
+    <a href="#penelitian">Penelitian</a>
+    <a href="#studi-kasus">Studi kasus</a>
+    <a href="#proyek">Proyek</a>
+    <a href="#keahlian">Keahlian</a>
+    <a href="#pendidikan">Pendidikan</a>
+    <a href="#kontak">Kontak</a>
+  </div>
+</header>
+
+<main id="konten">
+
+  <!-- ===================== Hero ===================== -->
+  <section class="hero" id="atas" aria-labelledby="judul-nama">
+    <div class="hero__inner">
+      <div class="hero__copy">
+        <p class="hello-chip glass hero-anim" style="--d:.05"><span class="dot" aria-hidden="true"></span>Halo, selamat datang</p>
+        <h1 class="hero__name hero-anim" id="judul-nama" style="--d:.12"><span>Laurensius</span><span>Dwi Juniansyah</span></h1>
+        <p class="hero__role hero-anim" style="--d:.24">Sarjana Administrasi Publik, Universitas Bengkulu</p>
+        <p class="hero__lead hero-anim" style="--d:.34">Saya membantu menyusun naskah akademik dan rancangan peraturan daerah, merapikan data dan arsip pemerintahan, dan meneliti bagaimana tumpukan sistem digital menambah beban kerja petugas di garis depan.</p>
+        <p class="hero__actions hero-anim" style="--d:.46">
+          <a class="btn btn--primary magnetic" href="mailto:Laurensiusdj06@gmail.com?subject=Halo%20Laurensius">Kirim email</a>
+          <a class="btn btn--glass magnetic" href="#penelitian">Lihat penelitian</a>
+          <a class="btn btn--glass magnetic" href="https://www.linkedin.com/in/laurensius-dwi-4a7738353" target="_blank" rel="noopener">LinkedIn</a>
+        </p>
+      </div>
+
+      <div class="hero__visual hero-anim" style="--d:.2">
+        <div class="portrait">
+          <div class="portrait__aura" aria-hidden="true"></div>
+          <div class="portrait__ring" aria-hidden="true"></div>
+          <div class="portrait__frame">
+            <img src="assets/foto.jpg" width="450" height="600" alt="Pas foto Laurensius Dwi Juniansyah mengenakan jas dan dasi hitam" fetchpriority="high" decoding="async">
+          </div>
+        </div>
+
+        <div class="float float--ipk glass"><div class="float__in"><small>IPK</small><b>3,58</b><small>dari 4,00</small></div></div>
+
+        <div class="float float--lulus glass">
+          <div class="float__in float__in--row">
+          <div><small>Lulus</small><b>13 Sep 2026</b><small>Sarjana Administrasi Publik</small></div>
+          <svg class="stamp" viewBox="0 0 120 120" role="img" aria-label="Cap: lulus 13 September 2026" focusable="false">
+            <defs>
+              <filter id="tinta" x="-5%" y="-5%" width="110%" height="110%">
+                <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" result="n"/>
+                <feDisplacementMap in="SourceGraphic" in2="n" scale="1.6"/>
+              </filter>
+              <path id="cincin" d="M 60,60 m -47,0 a 47,47 0 1,1 94,0 a 47,47 0 1,1 -94,0"/>
+            </defs>
+            <g filter="url(#tinta)" fill="none" stroke="currentColor">
+              <circle cx="60" cy="60" r="57" stroke-width="2.6"/>
+              <circle cx="60" cy="60" r="36" stroke-width="1.4"/>
+            </g>
+            <g filter="url(#tinta)" fill="currentColor" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="700">
+              <text font-size="9.4" letter-spacing="0.5" textLength="291" lengthAdjust="spacing"><textPath href="#cincin">UNIVERSITAS BENGKULU • ADMINISTRASI PUBLIK •</textPath></text>
+              <text x="60" y="59" text-anchor="middle" font-size="17" font-weight="800">LULUS</text>
+              <text x="60" y="74" text-anchor="middle" font-size="8.4">13 SEP 2026</text>
+            </g>
+          </svg>
+          </div>
+        </div>
+
+        <div class="float float--kampus glass"><div class="float__in"><small>Almamater</small><b>Universitas Bengkulu</b><small>Fakultas Ilmu Sosial dan Ilmu Politik</small></div></div>
+      </div>
+    </div>
+
+    <div class="stats glass hero-anim" style="--d:.6">
+      <div class="stat"><b data-count="3.58" data-decimals="2">3,58</b><span>IPK dari 4,00</span></div>
+      <div class="stat"><b data-count="6000">6.000</b><span>judul buku terkatalog di Inlislite</span></div>
+      <div class="stat"><b data-count="25">25</b><span>sesi membaca bersama</span></div>
+      <div class="stat"><b data-count="20" data-suffix="+">20+</b><span>sistem digital di sekitar SIGA yang saya teliti</span></div>
+    </div>
+  </section>
+
+  <!-- ===================== Profil ===================== -->
+  <section class="section" id="profil" aria-labelledby="h-profil">
+    <div class="section__head reveal"><h2 class="section__title" id="h-profil">Profil</h2></div>
+    <div class="about">
+      <div class="about__main glass reveal">
+        <p class="read">Saya lulusan S1 Administrasi Publik Universitas Bengkulu dengan IPK 3,58. Pengalaman saya ada di sisi kerja pemerintahan yang jarang terlihat: membantu menyusun Naskah Akademik dan rancangan Peraturan Daerah, mengolah Laporan Indeks Desa Membangun di Dinas PMD Provinsi Bengkulu, serta mengurus surat-menyurat dan arsip kedinasan.</p>
+        <p class="read">Skripsi saya meneliti sisi lain dari digitalisasi pemerintahan: apa yang dialami petugas ketika satu sistem informasi harus berjalan di tengah lebih dari dua puluh sistem lain dan sembilan lapis regulasi. Di luar kampus, saya menjalankan KKN literasi di Bengkulu Tengah dan membuat beberapa alat digital sebagai proyek pribadi.</p>
+      </div>
+      <div class="about__focus">
+        <div class="focus glass reveal" style="--d:.08"><h3>Kebijakan publik</h3><p>Naskah Akademik, rancangan Perda, dan analisis kebijakan.</p></div>
+        <div class="focus glass reveal" style="--d:.16"><h3>Administrasi pemerintahan</h3><p>Tata persuratan, kearsipan, dan pengelolaan dokumen resmi.</p></div>
+        <div class="focus glass reveal" style="--d:.24"><h3>Tata kelola data</h3><p>Laporan IDM, data keluarga pada SIGA, dan katalog digital.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Pengalaman ===================== -->
+  <section class="section" id="pengalaman" aria-labelledby="h-pengalaman">
+    <div class="section__head reveal"><h2 class="section__title" id="h-pengalaman">Pengalaman</h2></div>
+    <ol class="timeline">
+      <li class="tl reveal">
+        <p class="tl__type">Kerja</p>
+        <article class="tl__card glass">
+          <span class="tl__dot" aria-hidden="true"></span>
+          <h3>Staf Laboratorium Administrasi Publik</h3>
+          <p class="tl__org">Laboratorium Administrasi Publik, FISIP Universitas Bengkulu</p>
+          <ul class="tl__list">
+            <li>Membantu menyusun Naskah Akademik (NA) dan rancangan Peraturan Daerah (Perda) yang menjadi rujukan kebijakan pemerintah daerah.</li>
+            <li>Memfasilitasi kebutuhan teknis, koordinasi, dan dokumentasi rapat penyusunan Perda di Kota Lubuk Linggau bersama pemangku kepentingan.</li>
+            <li>Mengelola administrasi harian serta pengarsipan dokumen akademik dan proyek konsultansi laboratorium.</li>
+          </ul>
+        </article>
+      </li>
+      <li class="tl reveal">
+        <p class="tl__type">Magang</p>
+        <article class="tl__card glass">
+          <span class="tl__dot" aria-hidden="true"></span>
+          <h3>Peserta magang, pengolahan data dan administrasi kedinasan</h3>
+          <p class="tl__org">Dinas Pemberdayaan Masyarakat dan Desa (DPMD) Provinsi Bengkulu, 2025</p>
+          <ul class="tl__list">
+            <li>Mengolah dan menyusun Laporan Indeks Desa Membangun (IDM) periode 2023–2025, yang memetakan perkembangan dan kemandirian desa di tingkat Provinsi Bengkulu.</li>
+            <li>Mengelola administrasi kedinasan harian: surat masuk dan keluar, pengarsipan dokumen resmi, dan dokumentasi kegiatan dinas.</li>
+          </ul>
+        </article>
+      </li>
+      <li class="tl reveal">
+        <p class="tl__type">Pengabdian</p>
+        <article class="tl__card glass">
+          <span class="tl__dot" aria-hidden="true"></span>
+          <h3>Sekretaris tim, KKN Tematik Literasi (Kelompok 184, Periode 105)</h3>
+          <p class="tl__org">Universitas Bengkulu, Desa Pondok Kelapa, Kabupaten Bengkulu Tengah, Juni–Juli 2025</p>
+          <ul class="tl__list">
+            <li>Menjalankan program literasi di Perpustakaan Balai Buntar, termasuk digitalisasi 6.000 judul buku dengan Inlislite. Rinciannya ada di <a href="#studi-kasus">studi kasus</a>.</li>
+          </ul>
+        </article>
+      </li>
+      <li class="tl reveal">
+        <p class="tl__type">Organisasi</p>
+        <article class="tl__card glass">
+          <span class="tl__dot" aria-hidden="true"></span>
+          <h3>Anggota Bidang Publikasi, Dekorasi, dan Dokumentasi</h3>
+          <p class="tl__org">Himpunan Mahasiswa Administrasi Publik (HIMA AP), Universitas Bengkulu, 2022</p>
+          <ul class="tl__list">
+            <li>Merancang materi visual publikasi digital dengan Canva.</li>
+            <li>Mendokumentasikan kegiatan dan berkoordinasi lintas divisi untuk kebutuhan dekorasi, publikasi, dan pengarsipan.</li>
+          </ul>
+        </article>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ===================== Penelitian ===================== -->
+  <section class="section" id="penelitian" aria-labelledby="h-penelitian">
+    <div class="section__head reveal">
+      <h2 class="section__title" id="h-penelitian">Penelitian</h2>
+      <p class="section__sub">Skripsi tentang beban kerja yang menyertai digitalisasi pemerintahan.</p>
+    </div>
+
+    <article class="paper glass reveal">
+      <p class="paper__kind">Skripsi berbasis jurnal, S1 Administrasi Publik, Universitas Bengkulu, 2026</p>
+      <h3 class="paper__title" lang="en">Digital Layering in the Family Information System (SIGA): Evidence from the BKKBN Representative Office of Bengkulu Province</h3>
+      <p class="paper__alt">Fenomena digital layering pada Sistem Informasi Keluarga (SIGA) di Kemendukbangga/BKKBN Perwakilan Provinsi Bengkulu</p>
+      <p class="paper__authors">Laurensius Dwi Juniansyah, Jatmiko Yogopriyatno, dan Abdul Aziz Zulhakim. Naskah artikel jurnal.</p>
+      <div class="paper__text read">
+        <p>Penelitian kualitatif deskriptif ini bertanya apa yang terjadi di garis depan ketika sebuah sistem informasi nasional harus dijalankan di tengah banyak sistem lain. Datanya berasal dari wawancara mendalam semi-terstruktur dengan informan yang dipilih secara purposif, observasi, dan dokumentasi di Kantor Perwakilan Kemendukbangga/BKKBN Provinsi Bengkulu.</p>
+        <p>Hasilnya: SIGA berjalan di dalam tumpukan lebih dari dua puluh sistem digital dan sembilan lapis regulasi. Di atas kertas, SIGA sudah dikelola penuh di sepuluh kabupaten/kota (capaian 100% menurut LAKIP 2023). Di lapangan, keseragaman itu menyembunyikan beban kerja: server yang mati, literasi sistem petugas yang terbatas, dan pekerjaan manual untuk menambal celah.</p>
+        <p>Kesimpulannya, digitalisasi tidak selalu menyederhanakan pekerjaan birokrasi. Ia juga bisa menambah lapisan baru beban administratif. Kesenjangan antara capaian formal dan kenyataan di lapangan mencerminkan perbedaan kapasitas organisasi dalam mengelola aktivitas digital yang berlapis, bukan kegagalan teknis.</p>
+      </div>
+    </article>
+
+    <div class="layers glass reveal" data-active="1">
+      <div class="layers__scene" aria-hidden="true">
+        <div class="layers__stack">
+          <button class="layer layer--1" type="button" tabindex="-1" data-layer="1"></button>
+          <button class="layer layer--2" type="button" tabindex="-1" data-layer="2"></button>
+          <button class="layer layer--3" type="button" tabindex="-1" data-layer="3"></button>
+        </div>
+      </div>
+      <div class="layers__body">
+        <h3 class="subhead" style="margin-top:0">Tiga lapisan di sekitar SIGA</h3>
+        <div class="layers__tabs" role="tablist" aria-label="Lapisan digital di sekitar SIGA">
+          <button class="tab" role="tab" type="button" id="tab-1" data-layer="1" aria-selected="true" aria-controls="panel-1"><b>Regulasi</b><span>9 lapis aturan</span></button>
+          <button class="tab" role="tab" type="button" id="tab-2" data-layer="2" aria-selected="false" aria-controls="panel-2" tabindex="-1"><b>Sistem digital</b><span>20+ aplikasi</span></button>
+          <button class="tab" role="tab" type="button" id="tab-3" data-layer="3" aria-selected="false" aria-controls="panel-3" tabindex="-1"><b>Garis depan</b><span>petugas lapangan</span></button>
+        </div>
+        <div class="layers__panel" role="tabpanel" id="panel-1" aria-labelledby="tab-1" data-layer="1">
+          <h4>Sembilan lapis regulasi</h4>
+          <p>Antara 2009 dan 2025 terbit sembilan regulasi yang menaungi SIGA, antara lain UU 52/2009, PP 87/2014, Perpres 95/2018 tentang SPBE, serta Peraturan BKKBN 6/2022 dan 19/2023. Petugas harus memenuhi kewajiban administratif, pelaporan, dan koordinasi dari setiap lapis aturan itu.</p>
+        </div>
+        <div class="layers__panel" role="tabpanel" id="panel-2" aria-labelledby="tab-2" data-layer="2" hidden>
+          <h4>Lebih dari dua puluh sistem</h4>
+          <p>Sejak mulai mendigitalkan Program Bangga Kencana pada 2015, Kantor Perwakilan BKKBN Bengkulu mengadopsi lebih dari dua puluh aplikasi dengan fungsi dan kewajiban pelaporan yang berbeda. SIGA menjadi pusatnya: datanya dipakai Elsimil untuk penapisan stunting, menjadi dasar pelaporan ke E-Monev Bappenas, dan diverifikasi silang dengan SIRIKA.</p>
+        </div>
+        <div class="layers__panel" role="tabpanel" id="panel-3" aria-labelledby="tab-3" data-layer="3" hidden>
+          <h4>Beban jatuh ke petugas lapangan</h4>
+          <p>Di lapisan paling bawah, petugas menanggung dampaknya: server yang mati, literasi sistem yang terbatas, input berulang karena data tidak terintegrasi, dan kerja manual untuk menambal celah. Capaian formal tetap tampak penuh, sementara bebannya tidak terlihat.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="dims">
+      <article class="dim glass reveal"><h4>Kompleksitas</h4><p>Petugas mengoperasikan banyak sistem yang saling terhubung pada saat yang sama.</p></article>
+      <article class="dim glass reveal" style="--d:.1"><h4>Fragmentasi</h4><p>Data yang tidak terintegrasi memaksa input berulang dan koordinasi tambahan.</p></article>
+      <article class="dim glass reveal" style="--d:.2"><h4>Instabilitas</h4><p>Gangguan sistem memaksa petugas membuat jalan pintas dan memperbaiki sendiri pekerjaan digitalnya.</p></article>
+    </div>
+    <p class="paper__method">Analisis tematik memakai tiga dimensi di atas. Peta literatur disusun dengan VOSviewer dari data Scopus.</p>
+
+    <h3 class="subhead">Presentasi dan tulisan lain</h3>
+    <ul class="ledger glass reveal">
+      <li>
+        <time class="ledger__when" datetime="2026-08-28">28–29 Agustus 2026</time>
+        <p><strong>Presenter</strong>, <em lang="en">2nd International Conference: Transforming Society through Youth Engagement, Gender Equality, Inclusive Governance, and Climate Action toward the SDGs 2030</em>, Institut KAPAL Perempuan dan Bali Sruti Foundation. Makalah: <em lang="en">“Digital Layering and the Hidden Frontline Burden of Family Data Governance”</em>.</p>
+      </li>
+      <li>
+        <span class="ledger__when">2026</span>
+        <p>Ringkasan dan ulasan buku tentang kebijakan publik, ilmu pemerintahan, administrasi publik, dan teori pembangunan (tugas kuliah).</p>
+      </li>
+      <li>
+        <span class="ledger__when">2025–2026</span>
+        <p>Kajian tata kelola pemerintahan desa dalam Sanitasi Total Berbasis Masyarakat (STBM) di Desa Srikaton, Kecamatan Pondok Kelapa, Kabupaten Bengkulu Tengah (naskah kajian).</p>
+      </li>
+      <li>
+        <span class="ledger__when">2025</span>
+        <p>Proposal penelitian tentang pengaruh partisipasi masyarakat dan jaringan sosial terhadap kemandirian ekonomi pelaku usaha One Village One Product (OVOP) di Desa Pasar Pedati.</p>
+      </li>
+      <li>
+        <time class="ledger__when" datetime="2025-08">Agustus 2025</time>
+        <p>Kontributor dua naskah kajian lapangan Tim KKN Literasi 184: <em>“Sinergi Kuliah Kerja Nyata dan Perpustakaan Desa dalam Pemberdayaan Literasi Masyarakat: Studi Kasus di Perpustakaan Balai Buntar, Bengkulu Tengah”</em> dan <em>“Membangun Budaya Membaca Sejak Dini: Aksi Mengajar dan Literasi di SDN 54 Pondok Kelapa”</em>.</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ===================== Studi kasus ===================== -->
+  <section class="section" id="studi-kasus" aria-labelledby="h-studi">
+    <div class="section__head reveal"><h2 class="section__title" id="h-studi">Studi kasus</h2></div>
+    <article class="case glass reveal">
+      <h3 class="case__title">Perpustakaan Balai Buntar: 6.000 judul buku masuk katalog digital</h3>
+      <p class="case__meta">KKN Tematik Literasi, Kelompok 184, Desa Pondok Kelapa, Bengkulu Tengah. Juni–Juli 2025. Peran saya: sekretaris tim.</p>
+      <p class="case__text read">Perpustakaan desa ini memakai Inlislite, sistem otomasi perpustakaan berbasis web. Internet di desa terbatas, jadi kami menjalankan Inlislite dalam mode offline dan menyinkronkannya setiap hari.</p>
+
+      <div class="case__metrics">
+        <p class="bignum"><b data-count="6000">6.000</b><span>judul buku selesai dikatalog di Inlislite (100%)</span></p>
+        <figure class="range" aria-label="Pengunjung perpustakaan per hari: sebelum program 5 sampai 7 orang, sesudah program 10 sampai 15 orang">
+          <figcaption class="range__title">Pengunjung perpustakaan per hari</figcaption>
+          <div class="range__row">
+            <span>Sebelum</span>
+            <span class="range__track"><span class="range__bar" style="--from:5;--to:7"></span></span>
+            <span class="range__value">5–7</span>
+          </div>
+          <div class="range__row">
+            <span>Sesudah</span>
+            <span class="range__track"><span class="range__bar range__bar--after" style="--from:10;--to:15"></span></span>
+            <span class="range__value">10–15</span>
+          </div>
+          <div class="range__axis" aria-hidden="true">
+            <span></span>
+            <span class="range__ticks"><span style="--at:0">0</span><span style="--at:33.333">5</span><span style="--at:66.667">10</span><span style="--at:100">15</span></span>
+            <span></span>
+          </div>
+        </figure>
+      </div>
+
+      <ul class="case__steps">
+        <li><strong>Penataan layanan dan kegiatan membaca</strong><p>Menata layanan perpustakaan dan menjalankan 25 sesi membaca bersama, dengan rata-rata 10 anak per hari.</p></li>
+        <li><strong>Agar sistem tetap berjalan setelah kami pulang</strong><p>Melatih pengelola selama 3 hari, menyusun panduan praktis (cheat sheet), dan mendampingi 2 relawan lokal.</p></li>
+        <li><strong>Tulisan dari program ini</strong><p>Dua naskah kajian lapangan yang saya ikut tulis tercantum di bagian <a href="#penelitian">Penelitian</a>.</p></li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- ===================== Proyek digital ===================== -->
+  <section class="section" id="proyek" aria-labelledby="h-proyek">
+    <div class="section__head reveal">
+      <h2 class="section__title" id="h-proyek">Proyek digital</h2>
+      <p class="section__sub">Dua proyek pribadi di luar bidang kuliah. Keduanya saya kerjakan dengan bantuan asisten AI.</p>
+    </div>
+    <div class="projects">
+      <article class="project glass reveal">
+        <h3>AutoClip Studio</h3>
+        <p class="project__tag">Memotong momen terbaik dari video YouTube menjadi klip pendek</p>
+        <p class="project__text read">Ekstensi Chrome bernama AutoClip Companion memakai Gemini 2.5 Flash untuk mendeteksi momen yang berpotensi viral di halaman YouTube. Aplikasi desktopnya lalu memotong klip dengan FFmpeg, dan menyediakan editor subtitle, perpustakaan klip, serta perekaman cepat.</p>
+        <div class="flow" role="group" aria-label="Alur kerja AutoClip Studio">
+          <div class="flow__node">
+            <strong>Ekstensi Chrome</strong>
+            <span>AutoClip Companion, di halaman YouTube</span>
+            <strong>Aplikasi desktop</strong>
+            <span>Electron, React, TypeScript</span>
+          </div>
+          <span class="flow__link" aria-hidden="true"></span>
+          <div class="flow__node">
+            <strong>Backend lokal</strong>
+            <span>Python dan FastAPI, berjalan di komputer sendiri (port 8765)</span>
+          </div>
+          <span class="flow__link" aria-hidden="true"></span>
+          <div class="flow__node">
+            <strong>Alat di belakangnya</strong>
+            <span>Gemini 2.5 Flash untuk deteksi momen, yt-dlp untuk unduhan, FFmpeg untuk pemotongan dan subtitle</span>
+          </div>
+        </div>
+        <p class="project__stack">Dibuat dengan Python, FastAPI, Gemini API, yt-dlp, FFmpeg, Electron, React, TypeScript, Tailwind CSS, Vite, dan Chrome Extension (Manifest V3).</p>
+      </article>
+
+      <article class="project glass reveal">
+        <h3>Pengejaran Malam</h3>
+        <p class="project__tag">Animasi pendek yang seluruhnya dibuat dari kode</p>
+        <p class="project__text read">Empat adegan kejar-kejaran mobil di jalan tol pada malam hari, lengkap dengan efek asap dan tembakan, HUD kecepatan, kotak dialog, dan suara latar. Setiap elemen digambar sebagai komponen React, lalu dirender menjadi video dengan Remotion.</p>
+        <figure class="video glass">
+          <video controls preload="metadata" playsinline poster="assets/poster-pengejaran.jpg" aria-describedby="video-ket">
+            <source src="assets/pengejaran-malam.mp4" type="video/mp4">
+            Peramban Anda tidak dapat memutar video ini.
+          </video>
+          <figcaption id="video-ket">Video 15 detik, 1920×1080, 30 fps. Mobil polisi mengejar mobil penjahat di jalan tol malam hari, dengan dialog bertulis di bagian bawah layar. Dibuat dengan React, TypeScript, dan Remotion.</figcaption>
+        </figure>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== Keahlian ===================== -->
+  <section class="section" id="keahlian" aria-labelledby="h-keahlian">
+    <div class="section__head reveal"><h2 class="section__title" id="h-keahlian">Keahlian</h2></div>
+    <div class="skills">
+      <article class="skill skill--a glass reveal">
+        <h3>Administrasi dan tata kelola</h3>
+        <ul class="chips"><li class="chip">Administrasi pemerintahan</li><li class="chip">Administrasi publik</li><li class="chip">Tata persuratan dan kearsipan</li><li class="chip">Pengelolaan dokumen resmi</li><li class="chip">Penyusunan laporan instansi</li></ul>
+      </article>
+      <article class="skill skill--b glass reveal" style="--d:.08">
+        <h3>Kebijakan dan riset</h3>
+        <ul class="chips"><li class="chip">Naskah Akademik dan Perda</li><li class="chip">Laporan Indeks Desa Membangun (IDM)</li><li class="chip">Analisis kebijakan publik</li><li class="chip">Penulisan ilmiah</li><li class="chip">Riset kualitatif: wawancara, observasi, analisis tematik</li><li class="chip">Peta literatur: VOSviewer, Scopus</li></ul>
+      </article>
+      <article class="skill skill--c glass reveal" style="--d:.16">
+        <h3>Perangkat</h3>
+        <ul class="chips"><li class="chip">Microsoft Word, Excel, PowerPoint (bersertifikat)</li><li class="chip">Inlislite</li><li class="chip">Canva</li><li class="chip">Mendeley</li></ul>
+      </article>
+      <article class="skill skill--d glass reveal" style="--d:.24">
+        <h3>Teknis, lewat proyek pribadi</h3>
+        <ul class="chips"><li class="chip">Python</li><li class="chip">FastAPI</li><li class="chip">TypeScript</li><li class="chip">React</li><li class="chip">Electron</li><li class="chip">FFmpeg</li><li class="chip">Remotion</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== Pendidikan ===================== -->
+  <section class="section" id="pendidikan" aria-labelledby="h-pendidikan">
+    <div class="section__head reveal"><h2 class="section__title" id="h-pendidikan">Pendidikan</h2></div>
+    <div class="edu">
+      <article class="degree glass reveal">
+        <h3>Sarjana Administrasi Publik (S.AP.)</h3>
+        <p class="degree__meta">Universitas Bengkulu, Fakultas Ilmu Sosial dan Ilmu Politik. Lulus 13 September 2026, IPK 3,58 dari 4,00.</p>
+        <p class="read">Fokus kompetensi: kebijakan publik, administrasi pemerintahan, tata kelola kearsipan dan persuratan, manajemen proyek, dan analisis sosial.</p>
+      </article>
+      <div class="glass reveal" style="--d:.1">
+        <ul class="ledger">
+          <li>
+            <time class="ledger__when" datetime="2026-02-02">2 Februari 2026</time>
+            <p><strong>Peserta</strong>, Seminar Nasional Pelantikan DPD IAPA Bengkulu Periode 2026–2029, Universitas Bengkulu. Tema: “Policy Pro Poor Perspektif dalam Percepatan Pembangunan Daerah”.</p>
+          </li>
+          <li>
+            <time class="ledger__when" datetime="2023-11-18">18 November 2023</time>
+            <p><strong>Peserta</strong>, Human Career Motivation “The Power of Human”, Himpunan Mahasiswa Manajemen FEB KBM Universitas Bengkulu.</p>
+          </li>
+          <li>
+            <time class="ledger__when" datetime="2021-11-10">10 November 2021</time>
+            <p><strong>Peserta</strong>, Trial Class Product Design, Universitas Pelita Harapan.</p>
+          </li>
+          <li>
+            <span class="ledger__when">Sertifikat</span>
+            <p>Sertifikat kompetensi Microsoft Office.</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Kontak ===================== -->
+  <section class="section" id="kontak" aria-labelledby="h-kontak">
+    <div class="section__head reveal"><h2 class="section__title" id="h-kontak">Kontak</h2></div>
+    <div class="contact glass reveal">
+      <div class="contact__halo" aria-hidden="true"></div>
+      <h3 class="contact__lead">Punya peluang kerja, ide kolaborasi riset, atau pertanyaan tentang penelitian saya?</h3>
+      <a class="contact__mail" id="alamat-email" href="mailto:Laurensiusdj06@gmail.com?subject=Halo%20Laurensius">Laurensiusdj06@gmail.com</a>
+      <p class="contact__note">Kirim email dan saya akan membalas.</p>
+      <p class="contact__actions">
+        <a class="btn btn--primary magnetic" href="mailto:Laurensiusdj06@gmail.com?subject=Halo%20Laurensius">Kirim email</a>
+        <button class="btn btn--glass magnetic" type="button" id="salin-email">Salin email</button>
+        <a class="btn btn--glass magnetic" href="https://www.linkedin.com/in/laurensius-dwi-4a7738353" target="_blank" rel="noopener">Buka LinkedIn</a>
+      </p>
+      <p class="sr-only" id="status-salin" role="status" aria-live="polite"></p>
+      <p class="contact__meta">Bengkulu, Indonesia<br>linkedin.com/in/laurensius-dwi-4a7738353</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <span>© 2026 Laurensius Dwi Juniansyah</span>
+  <nav aria-label="Tautan footer">
+    <button type="button" id="putar-ulang">Putar ulang sambutan</button>
+    <a href="#atas">Kembali ke atas</a>
+  </nav>
+</footer>
+
+<aside class="toast glass" id="toast-gerak" role="status" hidden>
+  <p>Animasi dikurangi karena pengaturan perangkat Anda meminta gerak minimal. Mau melihat animasi penuh?</p>
+  <div class="toast__actions">
+    <button class="btn btn--primary" type="button" id="toast-aktif">Aktifkan animasi penuh</button>
+    <button class="btn btn--glass" type="button" id="toast-tutup">Tutup</button>
+  </div>
+</aside>
+
+<script>
+(function () {
+  'use strict';
+  var d = document, root = d.documentElement;
+  var reduce = root.classList.contains('reduce-motion');
+  var finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  function $(s, c) { return (c || d).querySelector(s); }
+  function $$(s, c) { return Array.prototype.slice.call((c || d).querySelectorAll(s)); }
+  function safe(fn) { try { fn(); } catch (e) { if (window.console) console.warn(e); } }
+
+  /* ---------- Tema ---------- */
+  safe(function () {
+    var btn = $('#tema');
+    var meta = $('meta[name="theme-color"]');
+    function sync() {
+      var dark = root.getAttribute('data-theme') === 'dark';
+      btn.setAttribute('aria-pressed', dark ? 'false' : 'true');
+      btn.setAttribute('aria-label', dark ? 'Ganti ke mode terang' : 'Ganti ke mode gelap');
+      if (meta) meta.setAttribute('content', dark ? '#040916' : '#EAF1FF');
+    }
+    sync();
+    btn.addEventListener('click', function () {
+      var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('tema', next); } catch (e) {}
+      sync();
+    });
+  });
+
+  /* ---------- Sambutan ---------- */
+  var intro = $('#sambutan'), skipBtn = $('#lewati'), introTimer = null;
+  var lockEls = [$('#konten'), $('#nav-wrap'), $('.footer')];
+  function setInert(on) { lockEls.forEach(function (el) { if (!el) return; if (on) el.setAttribute('inert', ''); else el.removeAttribute('inert'); }); }
+  function leaveIntro() {
+    if (!intro || intro.classList.contains('is-leaving')) return;
+    clearTimeout(introTimer);
+    intro.classList.add('is-leaving');
+    root.classList.add('intro-done');
+    setInert(false);
+    setTimeout(function () {
+      intro.hidden = true;
+      intro.classList.remove('is-playing', 'is-leaving');
+      root.classList.remove('intro-lock');
+    }, 950);
+  }
+  function startIntro() {
+    if (!intro) { root.classList.add('intro-done'); root.classList.remove('intro-lock'); return; }
+    root.classList.remove('intro-done');
+    root.classList.add('intro-lock');
+    intro.hidden = false;
+    intro.classList.remove('is-leaving', 'is-playing');
+    void intro.offsetWidth;
+    intro.classList.add('is-playing');
+    setInert(true);
+    if (skipBtn) skipBtn.focus({ preventScroll: true });
+    clearTimeout(introTimer);
+    introTimer = setTimeout(leaveIntro, 3800);
+  }
+  safe(function () {
+    if (intro) {
+      intro.addEventListener('click', leaveIntro);
+      d.addEventListener('keydown', function (e) {
+        if (!intro.hidden && !intro.classList.contains('is-leaving') && (e.key === 'Escape' || e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); leaveIntro(); }
+      });
+      var replay = $('#putar-ulang');
+      if (replay) replay.addEventListener('click', startIntro);
+    }
+    var fontsReady = (d.fonts && d.fonts.ready) ? Promise.race([d.fonts.ready, new Promise(function (r) { setTimeout(r, 1200); })]) : Promise.resolve();
+    fontsReady.then(startIntro, startIntro);
+  });
+
+  /* ---------- Gerak mengikuti kursor di hero ---------- */
+  safe(function () {
+    var hero = $('.hero');
+    if (!hero || !finePointer || reduce) return;
+    var tx = 0, ty = 0, cx = 0, cy = 0, raf = 0;
+    function step() {
+      cx += (tx - cx) * .09; cy += (ty - cy) * .09;
+      hero.style.setProperty('--px', cx.toFixed(4));
+      hero.style.setProperty('--py', cy.toFixed(4));
+      if (Math.abs(tx - cx) > .001 || Math.abs(ty - cy) > .001) raf = requestAnimationFrame(step); else raf = 0;
+    }
+    function kick() { if (!raf) raf = requestAnimationFrame(step); }
+    hero.addEventListener('pointermove', function (e) {
+      var r = hero.getBoundingClientRect();
+      tx = ((e.clientX - r.left) / r.width - .5) * 2;
+      ty = ((e.clientY - r.top) / r.height - .5) * 2;
+      kick();
+    }, { passive: true });
+    hero.addEventListener('pointerleave', function () { tx = 0; ty = 0; kick(); });
+  });
+
+  /* ---------- Cahaya yang mengikuti kursor pada kaca ---------- */
+  safe(function () {
+    if (!finePointer) return;
+    var raf = 0, last = null;
+    d.addEventListener('pointermove', function (e) {
+      last = e;
+      if (raf) return;
+      raf = requestAnimationFrame(function () {
+        raf = 0;
+        var el = last.target && last.target.closest ? last.target.closest('.glass') : null;
+        if (!el) return;
+        var r = el.getBoundingClientRect();
+        el.style.setProperty('--mx', (last.clientX - r.left) + 'px');
+        el.style.setProperty('--my', (last.clientY - r.top) + 'px');
+      });
+    }, { passive: true });
+  });
+
+  /* ---------- Tombol magnetis ---------- */
+  safe(function () {
+    if (!finePointer || reduce) return;
+    $$('.magnetic').forEach(function (b) {
+      b.addEventListener('pointermove', function (e) {
+        var r = b.getBoundingClientRect();
+        var x = (e.clientX - (r.left + r.width / 2)) / r.width;
+        var y = (e.clientY - (r.top + r.height / 2)) / r.height;
+        b.style.translate = (x * 12).toFixed(1) + 'px ' + (y * 9).toFixed(1) + 'px';
+      });
+      b.addEventListener('pointerleave', function () { b.style.translate = ''; });
+    });
+  });
+
+  /* ---------- Muncul saat digulir ---------- */
+  safe(function () {
+    var items = $$('.reveal');
+    if (!('IntersectionObserver' in window)) { items.forEach(function (el) { el.classList.add('in'); }); return; }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, { threshold: .1, rootMargin: '0px 0px -5% 0px' });
+    items.forEach(function (el) { io.observe(el); });
+  });
+
+  /* ---------- Hitung naik angka ---------- */
+  safe(function () {
+    function fmt(v, dec) { return v.toLocaleString('id-ID', { minimumFractionDigits: dec, maximumFractionDigits: dec }); }
+    $$('[data-count]').forEach(function (el) {
+      var target = parseFloat(el.getAttribute('data-count'));
+      var dec = parseInt(el.getAttribute('data-decimals') || '0', 10);
+      var suf = el.getAttribute('data-suffix') || '';
+      if (reduce || !('IntersectionObserver' in window)) { el.textContent = fmt(target, dec) + suf; return; }
+      var done = false;
+      var io = new IntersectionObserver(function (es) {
+        if (done || !es[0].isIntersecting) return;
+        if (!root.classList.contains('intro-done')) return;
+        done = true; io.disconnect();
+        var t0 = null, dur = 1600;
+        function tick(t) {
+          if (t0 === null) t0 = t;
+          var p = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - p, 4);
+          el.textContent = fmt(target * e, dec) + suf;
+          if (p < 1) requestAnimationFrame(tick); else el.textContent = fmt(target, dec) + suf;
+        }
+        el.textContent = fmt(0, dec) + suf;
+        requestAnimationFrame(tick);
+      }, { threshold: .6 });
+      io.observe(el);
+      /* Jika elemen sudah terlihat saat sambutan selesai, amati ulang. */
+      var mo = new MutationObserver(function () { if (root.classList.contains('intro-done')) { mo.disconnect(); io.unobserve(el); io.observe(el); } });
+      mo.observe(root, { attributes: true, attributeFilter: ['class'] });
+    });
+  });
+
+  /* ---------- Navigasi: penanda aktif, menu ponsel, progres gulir ---------- */
+  safe(function () {
+    var links = $$('.nav__links a'), pill = $('#nav-pill'), center = $('#nav-center');
+    var current = null;
+    function movePill(a) {
+      if (!a || !pill || !center.offsetWidth) return;
+      pill.style.width = a.offsetWidth + 'px';
+      pill.style.transform = 'translateX(' + a.offsetLeft + 'px)';
+      pill.style.opacity = 1;
+    }
+    var byId = {};
+    links.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
+    function setActive(a) {
+      links.forEach(function (x) { x.removeAttribute('aria-current'); });
+      if (a) { a.setAttribute('aria-current', 'true'); current = a; movePill(a); }
+    }
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { if (en.isIntersecting) setActive(byId[en.target.id]); });
+      }, { rootMargin: '-45% 0px -50% 0px' });
+      Object.keys(byId).forEach(function (id) { var el = d.getElementById(id); if (el) io.observe(el); });
+    }
+    var heroEl = $('#atas');
+    if ('IntersectionObserver' in window && heroEl) {
+      new IntersectionObserver(function (es) { if (es[0].isIntersecting) { links.forEach(function (x) { x.removeAttribute('aria-current'); }); current = null; if (pill) pill.style.opacity = 0; } }, { threshold: .55 }).observe(heroEl);
+    }
+    window.addEventListener('resize', function () { if (current) movePill(current); });
+    if (d.fonts && d.fonts.ready) d.fonts.ready.then(function () { if (current) movePill(current); });
+
+    var menuBtn = $('#menu-btn'), menu = $('#menu');
+    function setMenu(open) {
+      menu.hidden = !open;
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menuBtn.setAttribute('aria-label', open ? 'Tutup menu' : 'Buka menu');
+    }
+    menuBtn.addEventListener('click', function () { setMenu(menu.hidden); });
+    menu.addEventListener('click', function (e) { if (e.target.tagName === 'A') setMenu(false); });
+    d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !menu.hidden) { setMenu(false); menuBtn.focus(); } });
+
+    var bar = $('.progress i');
+    function onScroll() {
+      var h = root.scrollHeight - window.innerHeight;
+      bar.style.transform = 'scaleX(' + (h > 0 ? Math.min(window.scrollY / h, 1) : 0).toFixed(4) + ')';
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  });
+
+  /* ---------- Penjelajah lapisan ---------- */
+  safe(function () {
+    var box = $('.layers');
+    if (!box) return;
+    var tabs = $$('[role="tab"]', box), panels = $$('[role="tabpanel"]', box);
+    function select(n, focus) {
+      box.setAttribute('data-active', n);
+      tabs.forEach(function (t) {
+        var on = t.getAttribute('data-layer') === String(n);
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+        t.tabIndex = on ? 0 : -1;
+      });
+      panels.forEach(function (p) { p.hidden = p.getAttribute('data-layer') !== String(n); });
+      if (focus) tabs[n - 1].focus();
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { select(t.getAttribute('data-layer')); });
+      t.addEventListener('keydown', function (e) {
+        var n = null;
+        if (e.key === 'ArrowDown' || e.key === 'ArrowRight') n = ((i + 1) % tabs.length) + 1;
+        else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') n = ((i - 1 + tabs.length) % tabs.length) + 1;
+        else if (e.key === 'Home') n = 1;
+        else if (e.key === 'End') n = tabs.length;
+        if (n) { e.preventDefault(); select(n, true); }
+      });
+    });
+    $$('.layer', box).forEach(function (l) { l.addEventListener('click', function () { select(l.getAttribute('data-layer')); }); });
+  });
+
+  /* ---------- Salin email ---------- */
+  safe(function () {
+    var copyBtn = $('#salin-email'), status = $('#status-salin');
+    var text = $('#alamat-email').textContent.trim();
+    function copied() {
+      copyBtn.textContent = 'Disalin';
+      status.textContent = 'Email disalin';
+      setTimeout(function () { copyBtn.textContent = 'Salin email'; status.textContent = ''; }, 2200);
+    }
+    function fallback() {
+      var ta = d.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.opacity = '0';
+      d.body.appendChild(ta); ta.select();
+      var ok = false;
+      try { ok = d.execCommand('copy'); } catch (e) {}
+      d.body.removeChild(ta);
+      if (ok) copied(); else status.textContent = 'Gagal menyalin. Salin manual: ' + text;
+    }
+    copyBtn.addEventListener('click', function () {
+      if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(copied, fallback);
+      else fallback();
+    });
+  });
+
+  /* ---------- Animasi penuh / dikurangi ---------- */
+  safe(function () {
+    var btn = $('#gerak'), toast = $('#toast-gerak');
+    function setPref(v) { try { localStorage.setItem('gerak', v); } catch (e) {} window.location.reload(); }
+    if (btn) {
+      var on = !reduce, label = on ? 'Kurangi animasi' : 'Aktifkan animasi penuh';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.setAttribute('aria-label', label);
+      btn.setAttribute('title', label);
+      btn.classList.toggle('is-off', !on);
+      btn.addEventListener('click', function () { setPref(on ? 'kurang' : 'penuh'); });
+    }
+    if (toast && reduce) {
+      var seen = false;
+      try { seen = localStorage.getItem('gerakInfo') === '1'; } catch (e) {}
+      if (seen) return;
+      function mark() { try { localStorage.setItem('gerakInfo', '1'); } catch (e) {} }
+      var poll = setInterval(function () {
+        if (root.classList.contains('intro-done') && intro && !intro.classList.contains('is-playing')) {
+          clearInterval(poll);
+          setTimeout(function () {
+            toast.hidden = false;
+            setTimeout(function () { if (!toast.hidden) { toast.hidden = true; mark(); } }, 14000);
+          }, 1200);
+        }
+      }, 300);
+      $('#toast-aktif').addEventListener('click', function () { setPref('penuh'); });
+      $('#toast-tutup').addEventListener('click', function () { toast.hidden = true; mark(); });
+    }
+  });
+
+  window.__ok = true;
+})();
+</script>
+</body>
+</html>
