@@ -17,5 +17,6 @@ Buka `index.html` di browser. Tidak perlu instalasi apa pun. Font dimuat dari Go
 
 - Teks dan data: edit `index.html`.
 - Foto: ganti `assets/foto.jpg` (rasio 3:4).
+- CV: `assets/CV_Laurensius_Dwi_Juniansyah.pdf` adalah berkas yang diunduh lewat tombol "Unduh CV". Sumbernya `cv.html`: ubah isinya, buka di browser, lalu cetak ke PDF (ukuran A4, tanpa header dan footer, grafik latar menyala) dan timpa berkas PDF tersebut.
 - Video proyek: ganti `assets/pengejaran-malam.mp4` dan `assets/poster-pengejaran.jpg`.
 - Gambar pratinjau tautan: `assets/og-image.png` (1200 x 630 piksel).
