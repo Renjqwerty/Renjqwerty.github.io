@@ -185,7 +185,7 @@ h1, h2, h3, h4 { margin: 0; text-wrap: balance; }
   box-shadow: var(--shadow), inset 0 1px 0 var(--edge3);
 }
 /* Blur latar hanya dipakai di elemen yang benar-benar menumpuk di atas konten lain. */
-.nav, .menu, .float, .toast, .sambutan__skip, .hello-chip, .video {
+.nav, .menu, .float, .toast, .sambutan__skip, .hello-chip {
   -webkit-backdrop-filter: blur(var(--blur)) saturate(1.5);
   backdrop-filter: blur(var(--blur)) saturate(1.5);
 }
@@ -305,7 +305,7 @@ h1, h2, h3, h4 { margin: 0; text-wrap: balance; }
    Navigasi kapsul
    ========================================================== */
 .nav-wrap { position: fixed; top: 14px; left: 0; right: 0; z-index: 60; display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 0 12px; pointer-events: none; }
-.nav { pointer-events: auto; width: min(960px, 100%); display: flex; align-items: center; gap: 12px; padding: 8px 10px 8px 10px; border-radius: 999px; --blur: 18px; }
+.nav { pointer-events: auto; width: min(1020px, 100%); display: flex; align-items: center; gap: 12px; padding: 8px 10px 8px 10px; border-radius: 999px; --blur: 18px; }
 .nav__brand { display: flex; align-items: center; gap: 10px; flex: none; color: var(--strong); text-decoration: none; font-weight: 700; font-size: .95rem; padding-right: 6px; }
 .nav__mark {
   width: 36px; height: 36px; display: grid; place-items: center; border-radius: 12px;
@@ -316,7 +316,7 @@ h1, h2, h3, h4 { margin: 0; text-wrap: balance; }
 .nav__links { position: relative; display: flex; list-style: none; margin: 0; padding: 4px; gap: 2px; border-radius: 999px; background: rgba(255, 255, 255, .04); }
 .nav__links a {
   position: relative; z-index: 1; display: block; padding: 8px 12px; border-radius: 999px;
-  color: var(--muted); font-size: .86rem; font-weight: 600; text-decoration: none; transition: color .25s;
+  color: var(--muted); white-space: nowrap; font-size: .86rem; font-weight: 600; text-decoration: none; transition: color .25s;
 }
 .nav__links a:hover, .nav__links a[aria-current="true"] { color: var(--strong); }
 .nav__pill {
@@ -537,30 +537,11 @@ h1, h2, h3, h4 { margin: 0; text-wrap: balance; }
 .case__steps strong { display: block; margin-bottom: .35em; font-size: 1.02rem; font-weight: 800; letter-spacing: -.015em; color: var(--strong); }
 .case__steps p { margin: 0; font-size: .95rem; line-height: 1.6; color: var(--muted); }
 
-/* Proyek */
-.projects { display: grid; gap: 22px; }
-.project { padding: clamp(24px, 3.6vw, 50px); }
-.project h3 { font-size: clamp(1.7rem, 3.2vw, 2.5rem); font-weight: 800; letter-spacing: -.04em; line-height: 1.1; color: var(--strong); }
-.project__tag { margin: .55em 0 1.1em; font-family: var(--font-read); font-style: italic; color: var(--muted); }
-.project__text { max-width: 64ch; }
-.project__stack { max-width: 70ch; margin: 22px 0 0; font-size: .88rem; line-height: 1.7; color: var(--muted); }
-.flow { display: grid; grid-template-columns: minmax(0, 1fr) 56px minmax(0, 1fr) 56px minmax(0, 1.15fr); align-items: stretch; margin: 26px 0 0; }
-.flow__node { padding: 16px 18px; border-radius: 18px; border: 1px solid var(--line); background: var(--chip); font-size: .9rem; line-height: 1.5; }
-.flow__node strong { display: block; font-weight: 800; color: var(--strong); }
-.flow__node span { display: block; color: var(--muted); }
-.flow__node span + strong { margin-top: 10px; }
-.flow__link { align-self: center; height: 2px; border-radius: 2px; background: linear-gradient(90deg, transparent, var(--gold), transparent); background-size: 200% 100%; animation: alir 2.2s linear infinite; }
-@keyframes alir { to { background-position: -200% 0; } }
-.video { margin: 26px 0 0; padding: 10px; border-radius: 26px; }
-.video video { width: 100%; aspect-ratio: 16 / 9; border-radius: 17px; background: #000; }
-.video figcaption { margin: 12px 8px 4px; max-width: 74ch; font-size: .85rem; line-height: 1.55; color: var(--muted); }
-
 /* Keahlian */
 .skills { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 18px; }
 .skill { padding: 26px 26px 24px; }
 .skill--a, .skill--b { grid-column: span 3; }
-.skill--c { grid-column: span 2; }
-.skill--d { grid-column: span 4; }
+.skill--c { grid-column: 1 / -1; }
 .skill h3 { margin-bottom: 16px; font-size: 1.12rem; font-weight: 800; letter-spacing: -.02em; color: var(--strong); }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
 .chip { padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--chip); font-size: .88rem; font-weight: 600; line-height: 1.3; transition: transform .25s var(--ease), border-color .25s, box-shadow .25s; }
@@ -572,6 +553,19 @@ h1, h2, h3, h4 { margin: 0; text-wrap: balance; }
 .degree h3 { font-size: 1.55rem; font-weight: 800; letter-spacing: -.03em; line-height: 1.2; color: var(--strong); }
 .degree__meta { margin: .6em 0 1em; font-size: .92rem; font-weight: 600; line-height: 1.55; color: var(--muted); }
 .degree p:last-child { margin-bottom: 0; }
+
+/* Sertifikat */
+.certs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 18px; margin: 0; padding: 0; list-style: none; }
+.cert { padding: 14px 14px 22px; }
+.cert__link { display: block; border-radius: 14px; overflow: hidden; background: var(--chip); cursor: zoom-in; }
+.cert__link img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; }
+.cert h3 { margin: 16px 8px 0; font-size: 1.08rem; font-weight: 800; letter-spacing: -.01em; line-height: 1.3; color: var(--strong); }
+.cert p { margin: .5em 8px; font-size: .92rem; line-height: 1.55; color: var(--text); }
+.cert time { margin: 0 8px; font-size: .85rem; font-weight: 700; color: var(--muted); }
+.cert-view { max-width: 96vw; max-height: 96vh; padding: 0; border: 0; background: none; overflow: visible; }
+.cert-view::backdrop { background: rgba(2, 6, 16, .88); }
+.cert-view img { width: auto; max-width: 94vw; max-height: 90vh; border-radius: 10px; }
+.cert-view button { position: absolute; top: 10px; right: 10px; min-height: 44px; padding: 0 18px; border: 0; border-radius: 999px; background: #040916; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
 
 /* Kontak */
 .contact { padding: clamp(30px, 5vw, 72px); overflow: hidden; }
@@ -596,10 +590,10 @@ h1, h2, h3, h4 { margin: 0; text-wrap: balance; }
 
 /* Penyetelan jarak huruf: judul kecil tidak boleh terlalu rapat */
 h3, h4 { word-spacing: .05em; }
-.subhead, .tl__card h3, .focus h3, .dim h4, .skill h3, .layers__panel h4, .degree h3, .case__steps strong, .flow__node strong { letter-spacing: -.01em; }
+.subhead, .tl__card h3, .focus h3, .dim h4, .skill h3, .layers__panel h4, .degree h3, .case__steps strong { letter-spacing: -.01em; }
 .tab b { letter-spacing: 0; }
 .paper__title, .case__title, .contact__lead { letter-spacing: -.025em; }
-.project h3, .contact__mail { letter-spacing: -.03em; }
+.contact__mail { letter-spacing: -.03em; }
 
 /* ==========================================================
    Responsif
@@ -617,8 +611,7 @@ h3, h4 { word-spacing: .05em; }
   .about, .layers, .edu, .case__metrics { grid-template-columns: minmax(0, 1fr); }
   .layers__scene { min-height: 280px; }
   .skills { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .skill--a, .skill--b, .skill--c, .skill--d { grid-column: auto; }
-  .skill--d { grid-column: 1 / -1; }
+  .skill--a, .skill--b { grid-column: auto; }
 }
 @media (max-width: 760px) {
   .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -634,11 +627,7 @@ h3, h4 { word-spacing: .05em; }
   .tl__card { padding: 22px 22px 20px; }
   .ledger { padding: 4px 22px; }
   .ledger li { grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 18px 0; }
-  .flow { grid-template-columns: minmax(0, 1fr); }
-  .flow__link { width: 2px; height: 28px; justify-self: center; background: linear-gradient(180deg, transparent, var(--gold), transparent); background-size: 100% 200%; animation: alir-v 2.2s linear infinite; }
-  @keyframes alir-v { to { background-position: 0 -200%; } }
   .skills { grid-template-columns: minmax(0, 1fr); }
-  .skill--d { grid-column: auto; }
 }
 @media (max-width: 520px) {
   .nav__name { display: none; }
@@ -665,7 +654,6 @@ h3, h4 { word-spacing: .05em; }
 .reduce-motion .sambutan__halo b::before,
 .reduce-motion .float__in,
 .reduce-motion .hello-chip .dot,
-.reduce-motion .flow__link,
 .reduce-motion .contact__halo,
 .reduce-motion .sambutan__halo i { animation: none; }
 .reduce-motion .sambutan__halo i { opacity: .3; transform: scale(.82); }
@@ -690,7 +678,7 @@ h3, h4 { word-spacing: .05em; }
 .no-anim .hero__name span { background: none; color: var(--strong); -webkit-text-fill-color: currentColor; }
 
 @media print {
-  .sambutan, .nav-wrap, .aurora, .grain, .progress, .btn, .video, .footer nav { display: none !important; }
+  .sambutan, .nav-wrap, .aurora, .grain, .progress, .btn, .footer nav { display: none !important; }
   html, body { background: #fff !important; color: #000 !important; }
   .glass { background: none !important; box-shadow: none !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
   .js .reveal, .js:not(.intro-done) .hero-anim { opacity: 1 !important; transform: none !important; }
@@ -732,9 +720,9 @@ h3, h4 { word-spacing: .05em; }
         <li><a href="#pengalaman">Pengalaman</a></li>
         <li><a href="#penelitian">Penelitian</a></li>
         <li><a href="#studi-kasus">Studi kasus</a></li>
-        <li><a href="#proyek">Proyek</a></li>
         <li><a href="#keahlian">Keahlian</a></li>
         <li><a href="#pendidikan">Pendidikan</a></li>
+        <li><a href="#sertifikat">Sertifikat</a></li>
         <li><a href="#kontak">Kontak</a></li>
       </ul>
     </div>
@@ -756,9 +744,9 @@ h3, h4 { word-spacing: .05em; }
     <a href="#pengalaman">Pengalaman</a>
     <a href="#penelitian">Penelitian</a>
     <a href="#studi-kasus">Studi kasus</a>
-    <a href="#proyek">Proyek</a>
     <a href="#keahlian">Keahlian</a>
     <a href="#pendidikan">Pendidikan</a>
+    <a href="#sertifikat">Sertifikat</a>
     <a href="#kontak">Kontak</a>
   </div>
 </header>
@@ -822,7 +810,7 @@ h3, h4 { word-spacing: .05em; }
 
     <div class="stats glass hero-anim" style="--d:.6">
       <div class="stat"><b data-count="3.58" data-decimals="2">3,58</b><span>IPK dari 4,00</span></div>
-      <div class="stat"><b data-count="6000">6.000</b><span>judul buku terkatalog di Inlislite</span></div>
+      <div class="stat"><b data-count="2000">2.000</b><span>judul buku terkatalog di Inlislite</span></div>
       <div class="stat"><b data-count="25">25</b><span>sesi membaca bersama</span></div>
       <div class="stat"><b data-count="20" data-suffix="+">20+</b><span>sistem digital di sekitar SIGA yang saya teliti</span></div>
     </div>
@@ -834,7 +822,7 @@ h3, h4 { word-spacing: .05em; }
     <div class="about">
       <div class="about__main glass reveal">
         <p class="read">Saya lulusan S1 Administrasi Publik Universitas Bengkulu dengan IPK 3,58. Pengalaman saya ada di sisi kerja pemerintahan yang jarang terlihat: membantu menyusun Naskah Akademik dan rancangan Peraturan Daerah, mengolah Laporan Indeks Desa Membangun di Dinas PMD Provinsi Bengkulu, serta mengurus surat-menyurat dan arsip kedinasan.</p>
-        <p class="read">Skripsi saya meneliti sisi lain dari digitalisasi pemerintahan: apa yang dialami petugas ketika satu sistem informasi harus berjalan di tengah lebih dari dua puluh sistem lain dan sembilan lapis regulasi. Di luar kampus, saya menjalankan KKN literasi di Bengkulu Tengah dan membuat beberapa alat digital sebagai proyek pribadi.</p>
+        <p class="read">Skripsi saya meneliti sisi lain dari digitalisasi pemerintahan: apa yang dialami petugas ketika satu sistem informasi harus berjalan di tengah lebih dari dua puluh sistem lain dan sembilan lapis regulasi. Di luar kampus, saya menjalankan KKN literasi di Bengkulu Tengah.</p>
       </div>
       <div class="about__focus">
         <div class="focus glass reveal" style="--d:.08"><h3>Kebijakan publik</h3><p>Naskah Akademik, rancangan Perda, dan analisis kebijakan.</p></div>
@@ -880,7 +868,7 @@ h3, h4 { word-spacing: .05em; }
           <h3>Sekretaris tim, KKN Tematik Literasi (Kelompok 184, Periode 105)</h3>
           <p class="tl__org">Universitas Bengkulu, Desa Pondok Kelapa, Kabupaten Bengkulu Tengah, Juni–Juli 2025</p>
           <ul class="tl__list">
-            <li>Menjalankan program literasi di Perpustakaan Balai Buntar, termasuk digitalisasi 6.000 judul buku dengan Inlislite. Rinciannya ada di <a href="#studi-kasus">studi kasus</a>.</li>
+            <li>Menjalankan program literasi di Perpustakaan Balai Buntar Bengkulu Tengah, termasuk digitalisasi 2.000 judul buku dengan Inlislite. Rinciannya ada di <a href="#studi-kasus">studi kasus</a>.</li>
           </ul>
         </article>
       </li>
@@ -984,12 +972,12 @@ h3, h4 { word-spacing: .05em; }
   <section class="section" id="studi-kasus" aria-labelledby="h-studi">
     <div class="section__head reveal"><h2 class="section__title" id="h-studi">Studi kasus</h2></div>
     <article class="case glass reveal">
-      <h3 class="case__title">Perpustakaan Balai Buntar: 6.000 judul buku masuk katalog digital</h3>
+      <h3 class="case__title">Perpustakaan Balai Buntar Bengkulu Tengah: 2.000 judul buku masuk katalog digital</h3>
       <p class="case__meta">KKN Tematik Literasi, Kelompok 184, Desa Pondok Kelapa, Bengkulu Tengah. Juni–Juli 2025. Peran saya: sekretaris tim.</p>
       <p class="case__text read">Perpustakaan desa ini memakai Inlislite, sistem otomasi perpustakaan berbasis web. Internet di desa terbatas, jadi kami menjalankan Inlislite dalam mode offline dan menyinkronkannya setiap hari.</p>
 
       <div class="case__metrics">
-        <p class="bignum"><b data-count="6000">6.000</b><span>judul buku selesai dikatalog di Inlislite (100%)</span></p>
+        <p class="bignum"><b data-count="2000">2.000</b><span>judul buku selesai dikatalog di Inlislite (100%)</span></p>
         <figure class="range" aria-label="Pengunjung perpustakaan per hari: sebelum program 5 sampai 7 orang, sesudah program 10 sampai 15 orang">
           <figcaption class="range__title">Pengunjung perpustakaan per hari</figcaption>
           <div class="range__row">
@@ -1018,53 +1006,6 @@ h3, h4 { word-spacing: .05em; }
     </article>
   </section>
 
-  <!-- ===================== Proyek digital ===================== -->
-  <section class="section" id="proyek" aria-labelledby="h-proyek">
-    <div class="section__head reveal">
-      <h2 class="section__title" id="h-proyek">Proyek digital</h2>
-      <p class="section__sub">Dua proyek pribadi di luar bidang kuliah. Keduanya saya kerjakan dengan bantuan asisten AI.</p>
-    </div>
-    <div class="projects">
-      <article class="project glass reveal">
-        <h3>AutoClip Studio</h3>
-        <p class="project__tag">Memotong momen terbaik dari video YouTube menjadi klip pendek</p>
-        <p class="project__text read">Ekstensi Chrome bernama AutoClip Companion memakai Gemini 2.5 Flash untuk mendeteksi momen yang berpotensi viral di halaman YouTube. Aplikasi desktopnya lalu memotong klip dengan FFmpeg, dan menyediakan editor subtitle, perpustakaan klip, serta perekaman cepat.</p>
-        <div class="flow" role="group" aria-label="Alur kerja AutoClip Studio">
-          <div class="flow__node">
-            <strong>Ekstensi Chrome</strong>
-            <span>AutoClip Companion, di halaman YouTube</span>
-            <strong>Aplikasi desktop</strong>
-            <span>Electron, React, TypeScript</span>
-          </div>
-          <span class="flow__link" aria-hidden="true"></span>
-          <div class="flow__node">
-            <strong>Backend lokal</strong>
-            <span>Python dan FastAPI, berjalan di komputer sendiri (port 8765)</span>
-          </div>
-          <span class="flow__link" aria-hidden="true"></span>
-          <div class="flow__node">
-            <strong>Alat di belakangnya</strong>
-            <span>Gemini 2.5 Flash untuk deteksi momen, yt-dlp untuk unduhan, FFmpeg untuk pemotongan dan subtitle</span>
-          </div>
-        </div>
-        <p class="project__stack">Dibuat dengan Python, FastAPI, Gemini API, yt-dlp, FFmpeg, Electron, React, TypeScript, Tailwind CSS, Vite, dan Chrome Extension (Manifest V3).</p>
-      </article>
-
-      <article class="project glass reveal">
-        <h3>Pengejaran Malam</h3>
-        <p class="project__tag">Animasi pendek yang seluruhnya dibuat dari kode</p>
-        <p class="project__text read">Empat adegan kejar-kejaran mobil di jalan tol pada malam hari, lengkap dengan efek asap dan tembakan, HUD kecepatan, kotak dialog, dan suara latar. Setiap elemen digambar sebagai komponen React, lalu dirender menjadi video dengan Remotion.</p>
-        <figure class="video glass">
-          <video controls preload="metadata" playsinline poster="assets/poster-pengejaran.jpg" aria-describedby="video-ket">
-            <source src="assets/pengejaran-malam.mp4" type="video/mp4">
-            Peramban Anda tidak dapat memutar video ini.
-          </video>
-          <figcaption id="video-ket">Video 15 detik, 1920×1080, 30 fps. Mobil polisi mengejar mobil penjahat di jalan tol malam hari, dengan dialog bertulis di bagian bawah layar. Dibuat dengan React, TypeScript, dan Remotion.</figcaption>
-        </figure>
-      </article>
-    </div>
-  </section>
-
   <!-- ===================== Keahlian ===================== -->
   <section class="section" id="keahlian" aria-labelledby="h-keahlian">
     <div class="section__head reveal"><h2 class="section__title" id="h-keahlian">Keahlian</h2></div>
@@ -1080,10 +1021,6 @@ h3, h4 { word-spacing: .05em; }
       <article class="skill skill--c glass reveal" style="--d:.16">
         <h3>Perangkat</h3>
         <ul class="chips"><li class="chip">Microsoft Word, Excel, PowerPoint (bersertifikat)</li><li class="chip">Inlislite</li><li class="chip">Canva</li><li class="chip">Mendeley</li></ul>
-      </article>
-      <article class="skill skill--d glass reveal" style="--d:.24">
-        <h3>Teknis, lewat proyek pribadi</h3>
-        <ul class="chips"><li class="chip">Python</li><li class="chip">FastAPI</li><li class="chip">TypeScript</li><li class="chip">React</li><li class="chip">Electron</li><li class="chip">FFmpeg</li><li class="chip">Remotion</li></ul>
       </article>
     </div>
   </section>
@@ -1118,6 +1055,53 @@ h3, h4 { word-spacing: .05em; }
         </ul>
       </div>
     </div>
+  </section>
+
+  <!-- ===================== Sertifikat ===================== -->
+  <section class="section" id="sertifikat" aria-labelledby="h-sertifikat">
+    <div class="section__head reveal">
+      <h2 class="section__title" id="h-sertifikat">Sertifikat</h2>
+      <p class="section__sub">Klik gambar untuk memperbesar.</p>
+    </div>
+    <ul class="certs">
+      <li class="cert glass reveal" style="--d:0">
+        <a class="cert__link" href="assets/sertifikat/best-paper-bgsf-2026.webp" aria-label="Perbesar sertifikat: Best Paper Award, juara 3"><img src="assets/sertifikat/best-paper-bgsf-2026.webp" width="1061" height="1500" loading="lazy" alt="Sertifikat Best Paper Award, juara 3"></a>
+        <h3>Best Paper Award, juara 3</h3>
+        <p>Kategori Administrative Reform &amp; Data Governance, 2nd International Conference Bali Gender Studies Forum (BGSF). Bersama Jatmiko Yogopriyatno.</p>
+        <time datetime="2026-08-29">29 Agustus 2026</time>
+      </li>
+      <li class="cert glass reveal" style="--d:0.08">
+        <a class="cert__link" href="assets/sertifikat/presenter-bgsf-2026.webp" aria-label="Perbesar sertifikat: Presenter konferensi internasional"><img src="assets/sertifikat/presenter-bgsf-2026.webp" width="1061" height="1500" loading="lazy" alt="Sertifikat Presenter konferensi internasional"></a>
+        <h3>Presenter konferensi internasional</h3>
+        <p>2nd International Conference Bali Gender Studies Forum (BGSF), Yayasan Bali Sruti dan Institut KAPAL Perempuan.</p>
+        <time datetime="2026-08-28">28–29 Agustus 2026</time>
+      </li>
+      <li class="cert glass reveal" style="--d:0.16">
+        <a class="cert__link" href="assets/sertifikat/toefl-prediction-2026.webp" aria-label="Perbesar sertifikat: TOEFL Prediction Test, skor 473"><img src="assets/sertifikat/toefl-prediction-2026.webp" width="1219" height="997" loading="lazy" alt="Sertifikat TOEFL Prediction Test, skor 473"></a>
+        <h3>TOEFL Prediction Test, skor 473</h3>
+        <p>UPA Bahasa Universitas Bengkulu.</p>
+        <time datetime="2026-07-27">27 Juli 2026</time>
+      </li>
+      <li class="cert glass reveal" style="--d:0">
+        <a class="cert__link" href="assets/sertifikat/semnas-iapa-2026.webp" aria-label="Perbesar sertifikat: Peserta Seminar Nasional DPD IAPA Bengkulu"><img src="assets/sertifikat/semnas-iapa-2026.webp" width="1500" height="1060" loading="lazy" alt="Sertifikat Peserta Seminar Nasional DPD IAPA Bengkulu"></a>
+        <h3>Peserta Seminar Nasional DPD IAPA Bengkulu</h3>
+        <p>Tema “Policy Pro Poor Perspektif dalam Percepatan Pembangunan Daerah”, Universitas Bengkulu.</p>
+        <time datetime="2026-02-02">2 Februari 2026</time>
+      </li>
+      <li class="cert glass reveal" style="--d:0.08">
+        <a class="cert__link" href="assets/sertifikat/human-career-2023.webp" aria-label="Perbesar sertifikat: Peserta Human Career Motivation"><img src="assets/sertifikat/human-career-2023.webp" width="1500" height="1061" loading="lazy" alt="Sertifikat Peserta Human Career Motivation"></a>
+        <h3>Peserta Human Career Motivation</h3>
+        <p>“The Power of Human”, Himpunan Mahasiswa Manajemen FEB KBM Universitas Bengkulu.</p>
+        <time datetime="2023-11-18">18 November 2023</time>
+      </li>
+      <li class="cert glass reveal" style="--d:0.16">
+        <a class="cert__link" href="assets/sertifikat/pkkmb-2022.webp" aria-label="Perbesar sertifikat: Peserta PKKMB 2022"><img src="assets/sertifikat/pkkmb-2022.webp" width="1500" height="1060" loading="lazy" alt="Sertifikat Peserta PKKMB 2022"></a>
+        <h3>Peserta PKKMB 2022</h3>
+        <p>Pengenalan Kehidupan Kampus Mahasiswa Baru, Universitas Bengkulu.</p>
+        <time datetime="2022-08-08">8–11 Agustus 2022</time>
+      </li>
+    </ul>
+    <dialog class="cert-view" id="cert-view" aria-label="Sertifikat diperbesar"><img alt=""><button type="button">Tutup</button></dialog>
   </section>
 
   <!-- ===================== Kontak ===================== -->
@@ -1455,6 +1439,19 @@ h3, h4 { word-spacing: .05em; }
   });
 
   window.__ok = true;
+})();
+</script>
+<script>
+(function () {
+  var view = document.getElementById('cert-view'), img = view.querySelector('img');
+  if (!view.showModal) return; // tanpa <dialog>, tautan membuka gambarnya langsung
+  document.querySelectorAll('.cert__link').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault(); img.src = a.href; img.alt = a.querySelector('img').alt; view.showModal();
+    });
+  });
+  view.addEventListener('click', function (e) { if (e.target !== img) view.close(); });
 })();
 </script>
 </body>
