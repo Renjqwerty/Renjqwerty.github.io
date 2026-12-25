@@ -5,50 +5,30 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>CV Laurensius Dwi Juniansyah</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
 <style>
-/* Sumber CV. Buka di browser lalu cetak ke PDF (ukuran A4, tanpa header/footer, grafik latar menyala)
-   untuk memperbarui assets/CV_Laurensius_Dwi_Juniansyah.pdf. Satu kolom dan teks asli agar terbaca sistem ATS. */
-@page { size: A4; margin: 15mm 17mm 16mm 17mm; }
-:root { --ink: #13203A; --muted: #4A5877; --accent: #0055A5; --gold: #E9B04A; --line: #CBD5E6; }
+/* Sumber CV. Buka di browser lalu cetak ke PDF (ukuran A4, tanpa header/footer)
+   untuk memperbarui assets/CV_Laurensius_Dwi_Juniansyah.pdf.
+   Format ATS: satu kolom, hitam putih, Arial, tanpa ikon, tabel, atau teks rata kanan. */
+@page { size: A4; margin: 18mm 19mm; }
 * { box-sizing: border-box; }
-html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-body { margin: 0; color: var(--ink); background: #fff; font: 400 9.9pt/1.45 'Plus Jakarta Sans', Calibri, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+body { margin: 0; color: #000; background: #fff; font: 10.5pt/1.4 Arial, Helvetica, sans-serif; }
 @media screen { body { max-width: 840px; margin: 0 auto; padding: 32px 36px 56px; } }
-a { color: inherit; text-decoration: none; }
-
-.head { position: relative; padding-bottom: 10pt; margin-bottom: 3pt; border-bottom: 2.2pt solid var(--accent); }
-.head::after { content: ""; position: absolute; left: 0; bottom: -2.2pt; width: 54pt; height: 2.2pt; background: var(--gold); }
-h1 { margin: 0; font-size: 25pt; font-weight: 800; letter-spacing: -.025em; line-height: 1.05; }
-.role { margin: 5pt 0 0; font-size: 11.5pt; font-weight: 700; color: var(--accent); }
-.focus { margin: 1pt 0 0; font-size: 9.6pt; color: var(--muted); }
-.contact { margin: 8pt 0 0; font-size: 9.4pt; }
-.contact span { white-space: nowrap; }
-.contact span:not(:last-child)::after { content: "|"; margin: 0 7pt; color: var(--line); }
-
-h2 { margin: 11pt 0 6pt; padding-bottom: 3pt; border-bottom: .8pt solid var(--line); font-size: 10.2pt; font-weight: 800; letter-spacing: .01em; color: var(--accent); break-after: avoid; }
-p { margin: 0 0 5pt; }
-.entry { margin: 0 0 7.5pt; break-inside: avoid; }
-.entry__head { display: flex; justify-content: space-between; align-items: baseline; gap: 12pt; }
-h3 { margin: 0; font-size: 10.3pt; font-weight: 700; line-height: 1.35; }
-.date { flex: none; font-size: 9.3pt; font-weight: 600; color: var(--muted); white-space: nowrap; }
-.org { margin: 0 0 3pt; font-size: 9.4pt; color: var(--muted); }
-ul { margin: 2pt 0 0; padding-left: 12pt; }
-li { margin: 0 0 2.2pt; padding-left: 1pt; }
-li::marker { color: var(--accent); }
-.skills p { margin: 0 0 4pt; }
-.skills strong { font-weight: 700; }
+h1 { margin: 0; font-size: 18pt; line-height: 1.2; }
+h2 { margin: 12pt 0 5pt; padding-bottom: 2pt; border-bottom: .75pt solid #000; font-size: 11.5pt; text-transform: uppercase; break-after: avoid; }
+h3 { margin: 0; font-size: 10.5pt; }
+p { margin: 0 0 3pt; }
+.entry { margin: 0 0 8pt; break-inside: avoid; }
+ul { margin: 2pt 0 0; padding-left: 14pt; }
+li { margin: 0 0 2.5pt; break-inside: avoid; }
 </style>
 </head>
 <body>
 
-<header class="head">
+<header>
   <h1>Laurensius Dwi Juniansyah</h1>
-  <p class="role">Sarjana Administrasi Publik (S.AP.)</p>
-  <p class="focus">Kebijakan publik, administrasi pemerintahan, dan tata kelola data</p>
-  <p class="contact"><span>Bengkulu, Indonesia</span><span>Laurensiusdj06@gmail.com</span><span>linkedin.com/in/laurensius-dwi-4a7738353</span><span>renjqwerty.github.io</span></p>
+  <p>Sarjana Administrasi Publik (S.AP.)</p>
+  <p>Kebijakan publik, administrasi pemerintahan, dan tata kelola data</p>
+  <p>Bengkulu, Indonesia | Laurensiusdj06@gmail.com<br>linkedin.com/in/laurensius-dwi-4a7738353 | renjqwerty.github.io</p>
 </header>
 
 <section>
@@ -59,8 +39,8 @@ li::marker { color: var(--accent); }
 <section>
   <h2>Pendidikan</h2>
   <div class="entry">
-    <div class="entry__head"><h3>Sarjana Administrasi Publik (S.AP.), IPK 3,58 / 4,00</h3><span class="date">Lulus 13 September 2026</span></div>
-    <p class="org">Universitas Bengkulu, Fakultas Ilmu Sosial dan Ilmu Politik (FISIP)</p>
+    <h3>Sarjana Administrasi Publik (S.AP.), IPK 3,58 / 4,00</h3>
+    <p>Universitas Bengkulu, Fakultas Ilmu Sosial dan Ilmu Politik (FISIP) | Lulus 13 September 2026</p>
     <ul>
       <li>Fokus kompetensi: kebijakan publik, administrasi pemerintahan, tata kelola kearsipan dan persuratan, manajemen proyek, dan analisis sosial.</li>
       <li>Skripsi: Fenomena Digital Layering pada Sistem Informasi Keluarga (SIGA) di Kemendukbangga/BKKBN Perwakilan Provinsi Bengkulu (penelitian kualitatif).</li>
@@ -71,8 +51,8 @@ li::marker { color: var(--accent); }
 <section>
   <h2>Pengalaman kerja dan magang</h2>
   <div class="entry">
-    <div class="entry__head"><h3>Staf Laboratorium Administrasi Publik</h3><span class="date">2024 – sekarang</span></div>
-    <p class="org">Laboratorium Administrasi Publik, FISIP Universitas Bengkulu</p>
+    <h3>Staf Laboratorium Administrasi Publik</h3>
+    <p>Laboratorium Administrasi Publik, FISIP Universitas Bengkulu | 2024 – sekarang</p>
     <ul>
       <li>Membantu menyusun Naskah Akademik (NA) dan rancangan Peraturan Daerah (Perda) yang menjadi rujukan kebijakan pemerintah daerah.</li>
       <li>Memfasilitasi kebutuhan teknis, koordinasi, dan dokumentasi rapat penyusunan Perda di Kota Lubuk Linggau bersama pemangku kepentingan.</li>
@@ -80,8 +60,8 @@ li::marker { color: var(--accent); }
     </ul>
   </div>
   <div class="entry">
-    <div class="entry__head"><h3>Peserta Magang, Pengolahan Data dan Administrasi Kedinasan</h3><span class="date">2025</span></div>
-    <p class="org">Dinas Pemberdayaan Masyarakat dan Desa (DPMD) Provinsi Bengkulu</p>
+    <h3>Peserta Magang, Pengolahan Data dan Administrasi Kedinasan</h3>
+    <p>Dinas Pemberdayaan Masyarakat dan Desa (DPMD) Provinsi Bengkulu | 2025</p>
     <ul>
       <li>Mengolah dan menyusun Laporan Indeks Desa Membangun (IDM) periode 2023–2025 untuk memetakan perkembangan dan kemandirian desa di tingkat Provinsi Bengkulu.</li>
       <li>Mengelola administrasi kedinasan harian: surat masuk dan keluar, pengarsipan dokumen resmi, dan dokumentasi kegiatan dinas.</li>
@@ -92,8 +72,8 @@ li::marker { color: var(--accent); }
 <section>
   <h2>Pengabdian masyarakat</h2>
   <div class="entry">
-    <div class="entry__head"><h3>Sekretaris Tim, KKN Tematik Literasi (Kelompok 184, Periode 105)</h3><span class="date">Juni – Juli 2025</span></div>
-    <p class="org">Universitas Bengkulu, Desa Pondok Kelapa, Kabupaten Bengkulu Tengah</p>
+    <h3>Sekretaris Tim, KKN Tematik Literasi (Kelompok 184, Periode 105)</h3>
+    <p>Universitas Bengkulu, Desa Pondok Kelapa, Kabupaten Bengkulu Tengah | Juni – Juli 2025</p>
     <ul>
       <li>Mendigitalkan dan mengatalog 2.000 judul buku (100% terkatalog) di Perpustakaan Balai Buntar Bengkulu Tengah, memakai mode offline dan sinkronisasi harian karena jaringan internet terbatas.</li>
       <li>Meningkatkan kunjungan harian perpustakaan dari 5–7 menjadi 10–15 orang melalui penataan layanan dan 25 sesi membaca bersama.</li>
@@ -105,8 +85,8 @@ li::marker { color: var(--accent); }
 <section>
   <h2>Pengalaman organisasi</h2>
   <div class="entry">
-    <div class="entry__head"><h3>Anggota Bidang Publikasi, Dekorasi, dan Dokumentasi</h3><span class="date">2022</span></div>
-    <p class="org">Himpunan Mahasiswa Administrasi Publik (HIMA AP), Universitas Bengkulu</p>
+    <h3>Anggota Bidang Publikasi, Dekorasi, dan Dokumentasi</h3>
+    <p>Himpunan Mahasiswa Administrasi Publik (HIMA AP), Universitas Bengkulu | 2022</p>
     <ul>
       <li>Merancang materi visual publikasi digital dengan Canva.</li>
       <li>Mendokumentasikan kegiatan dan berkoordinasi lintas divisi untuk kebutuhan dekorasi, publikasi, dan pengarsipan.</li>
@@ -133,7 +113,7 @@ li::marker { color: var(--accent); }
   </ul>
 </section>
 
-<section class="skills">
+<section>
   <h2>Keahlian</h2>
   <p><strong>Administrasi dan tata kelola:</strong> administrasi pemerintahan, administrasi publik, tata persuratan dan kearsipan, pengelolaan dokumen resmi, penyusunan laporan instansi.</p>
   <p><strong>Kebijakan dan riset:</strong> Naskah Akademik dan Perda, Laporan Indeks Desa Membangun (IDM), analisis kebijakan publik, penulisan ilmiah, riset kualitatif (wawancara, observasi, analisis tematik), peta literatur (VOSviewer, Scopus).</p>
